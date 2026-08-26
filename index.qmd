@@ -1,0 +1,64 @@
+---
+title: "About me"
+---
+
+# About me
+
+I am a **bioinformatician** interested in the analysis and interpretation of biological data using computational approaches.
+
+My work sits at the intersection of **bioinformatics, computational biology and data science**, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.
+
+I use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation.
+
+## Research interests
+
+My main interests include:
+
+- 🧬 Genomics and transcriptomics
+- 🧫 RNA-seq and single-cell RNA-seq
+- 📊 Statistical analysis and data visualization
+- 🧪 Reproducible bioinformatics workflows
+- 💻 R and Python for biological data analysis
+- 🔬 Computational approaches to biological questions
+
+## Selected projects
+
+### Single-cell RNA-seq analysis
+
+**Analysis and characterization of cell populations using single-cell transcriptomic data.**
+
+`R` · `Seurat` · `scRNA-seq` · `Bioconductor`
+
+[View project →](projects/single-cell.qmd)
+
+---
+
+### RNA-seq differential expression analysis
+
+**End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.**
+
+`R` · `DESeq2` · `Bioconductor` · `ggplot2`
+
+[View project →](projects/rnaseq.qmd)
+
+---
+
+### Reproducible bioinformatics workflows
+
+**Development of reproducible and automated workflows for processing and analysing sequencing data.**
+
+`Python` · `R` · `Linux` · `Git` · `Nextflow`
+
+[View project →](projects/workflows.qmd)
+
+## News
+
+**2026** — Currently developing my bioinformatics portfolio and documenting computational projects.
+
+**2026** — Working on reproducible analyses of high-throughput biological data.
+
+## Contact
+
+I am always interested in discussing **bioinformatics, computational biology, reproducible research and data analysis**.
+
+[GitHub](https://github.com/) · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:your.email@example.com)
