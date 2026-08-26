@@ -1,6 +1,17 @@
 ---
 title: "About me"
 ---
+<div class="profile">
+
+<img src="assets/profile.jpg" class="profile-photo">
+
+<h1>Prénom Nom</h1>
+
+<p class="profile-role">Bioinformatician</p>
+
+<p class="profile-location">📍 France</p>
+
+</div>
 
 # About me
 
