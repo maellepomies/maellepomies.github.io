@@ -1,0 +1,26 @@
+---
+title: "Reproducible bioinformatics workflows"
+subtitle: "Automated pipelines for sequencing data"
+description: "Development of reproducible and automated workflows for processing and analysing sequencing data."
+date: 2026-03-05
+categories: [Python, R, Linux, Git, Nextflow]
+image: ../assets/project-placeholder.png
+---
+
+## Overview
+
+Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis).
+
+## Methods
+
+- Pipeline design with `Nextflow` / `Snakemake`
+- Containerization with `Docker`
+- Version control and CI with `Git` / GitHub Actions
+
+## Results
+
+Describe the key results or impact (e.g. reduced runtime, easier reuse across projects).
+
+## Links
+
+- [Code repository](https://github.com/maellepomies)

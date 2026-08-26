@@ -1,0 +1,73 @@
+---
+title: "CV"
+toc: true
+toc-location: right
+---
+
+::: {.cv-download}
+[📄 Download CV as PDF](cv.pdf){.btn-download}
+:::
+
+## Education
+
+**PhD in Bioinformatics** — *University name*
+2024 – present
+: Short description of the thesis topic and main methods used.
+
+**MSc in Bioinformatics / Computational Biology** — *University name*
+2022 – 2024
+: Short description — relevant coursework, master's thesis topic.
+
+**BSc in Biology / Life Sciences** — *University name*
+2019 – 2022
+: Short description.
+
+## Research & work experience
+
+**Research position / internship title** — *Lab or company name*
+2024 – present
+: - Brief bullet describing the main contribution
+  - Another bullet with a concrete result or method used
+  - Tools: `R`, `Python`, `Nextflow`
+
+**Previous position / internship title** — *Lab or company name*
+2023
+: - Brief bullet describing the main contribution
+  - Tools: `Bioconductor`, `Seurat`, `DESeq2`
+
+## Skills
+
+::: {.skills-grid}
+**Programming**
+: R · Python · Bash · Git
+
+**Bioinformatics**
+: RNA-seq · scRNA-seq · Bioconductor · Nextflow · Snakemake
+
+**Data & stats**
+: Statistical modeling · Data visualization (ggplot2, matplotlib) · Reproducible research
+
+**Other**
+: Linux/HPC · Docker · Quarto/R Markdown
+:::
+
+## Awards & funding
+
+- **Year** — Name of award, fellowship, or grant, awarding body.
+
+## Teaching & mentoring
+
+- **Year** — Role (e.g. teaching assistant), course name, institution.
+
+## Talks & presentations
+
+- **Year** — "Title of the talk", Conference/Event name, location.
+
+## Languages
+
+- French — Native
+- English — Fluent
+
+---
+
+*Full CV also available as [PDF](cv.pdf).*

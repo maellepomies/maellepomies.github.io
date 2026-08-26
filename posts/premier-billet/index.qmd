@@ -1,0 +1,19 @@
+---
+title: "Welcome to my blog"
+description: "First post — how this site is built and what to expect here."
+date: 2026-08-26
+categories: [meta, quarto]
+image: featured.png
+---
+
+This is the first post on my new website, built with [Quarto](https://quarto.org/).
+
+I'll use this space to write short notes about bioinformatics projects, tools I'm learning, and things I want to document for future reference.
+
+## Why Quarto?
+
+- Native support for R and Python code chunks
+- Easy to keep publications and CV up to date
+- Built-in blog listing (this page!) with almost no configuration
+
+To add a new post, create a new folder under `posts/` with an `index.qmd` file inside, following the same structure as this one.

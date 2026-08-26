@@ -1,0 +1,28 @@
+---
+title: "Single-cell RNA-seq analysis"
+subtitle: "Cell population characterization from scRNA-seq data"
+description: "Analysis and characterization of cell populations using single-cell transcriptomic data."
+date: 2026-01-15
+categories: [R, Seurat, scRNA-seq, Bioconductor]
+image: ../assets/project-placeholder.png
+---
+
+## Overview
+
+Short summary of the project: what biological question it addresses, what data was used, and the main outcome.
+
+## Methods
+
+- Quality control and filtering of single-cell data
+- Normalization and dimensionality reduction
+- Clustering and cell type annotation
+- Tools: `R`, `Seurat`, `Bioconductor`
+
+## Results
+
+Describe the key results here — figures, plots, or a link to a report/notebook.
+
+## Links
+
+- [Code repository](https://github.com/maellepomies)
+- [Report / notebook](#)

@@ -1,0 +1,14 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  fields: [image, title, subtitle, description, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: false
+---

@@ -1,19 +1,13 @@
 ---
 title: "About me"
 ---
+
 <div class="profile">
-
-<img src="assets/profile.jpg" class="profile-photo">
-
-<h1>Prénom Nom</h1>
-
-<p class="profile-role">Bioinformatician</p>
-
-<p class="profile-location">📍 France</p>
-
+  <img src="assets/profile.jpg" class="profile-photo" alt="Profile photo">
+  <h1>Prénom Nom</h1>
+  <p class="profile-role">Bioinformatician</p>
+  <p class="profile-location">📍 France</p>
 </div>
-
-# About me
 
 I am a **bioinformatician** interested in the analysis and interpretation of biological data using computational approaches.
 
@@ -23,8 +17,6 @@ I use computational methods to address biological questions, from data preproces
 
 ## Research interests
 
-My main interests include:
-
 - 🧬 Genomics and transcriptomics
 - 🧫 RNA-seq and single-cell RNA-seq
 - 📊 Statistical analysis and data visualization
@@ -32,44 +24,18 @@ My main interests include:
 - 💻 R and Python for biological data analysis
 - 🔬 Computational approaches to biological questions
 
-## Selected projects
-
-### Single-cell RNA-seq analysis
-
-**Analysis and characterization of cell populations using single-cell transcriptomic data.**
-
-`R` · `Seurat` · `scRNA-seq` · `Bioconductor`
-
-[View project →](projects/single-cell.qmd)
-
----
-
-### RNA-seq differential expression analysis
-
-**End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.**
-
-`R` · `DESeq2` · `Bioconductor` · `ggplot2`
-
-[View project →](projects/rnaseq.qmd)
-
----
-
-### Reproducible bioinformatics workflows
-
-**Development of reproducible and automated workflows for processing and analysing sequencing data.**
-
-`Python` · `R` · `Linux` · `Git` · `Nextflow`
-
-[View project →](projects/workflows.qmd)
-
 ## News
 
+::: {.news-list}
 **2026** — Currently developing my bioinformatics portfolio and documenting computational projects.
 
 **2026** — Working on reproducible analyses of high-throughput biological data.
+:::
+
+See the [CV](cv.qmd) page for education and experience, [Projects](projects.qmd) for selected work, and [Publications](publications.qmd) for my papers.
 
 ## Contact
 
 I am always interested in discussing **bioinformatics, computational biology, reproducible research and data analysis**.
 
-[GitHub](https://github.com/) · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:your.email@example.com)
+[GitHub](https://github.com/maellepomies) · [LinkedIn](https://www.linkedin.com/in/USERNAME/) · [Email](mailto:your.email@example.com)

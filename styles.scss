@@ -1,531 +1,123 @@
-/* ============================================================
-   BIOINFORMATICS ACADEMIC PORTFOLIO
-   Academic Pages inspired theme for Quarto
-   ============================================================ */
+/*-- scss:defaults --*/
+$theme: "cosmo" !default;
 
-/* ---------- Google fonts ---------- */
+$body-bg: #ffffff;
+$body-color: #2b2b2b;
+$link-color: #2c5f9e;
+$navbar-bg: #ffffff;
+$navbar-fg: #2b2b2b;
+$sidebar-bg: #f7f8fa;
+$font-family-sans-serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
+$font-family-serif: Georgia, "Times New Roman", serif;
+$presentation-heading-font: $font-family-serif;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&display=swap');
-
-
-/* ============================================================
-   VARIABLES
-   ============================================================ */
-
-:root {
-  --text-color: #333333;
-  --heading-color: #222222;
-  --muted-color: #777777;
-
-  --accent-color: #176b5b;
-  --accent-hover: #0f5145;
-
-  --border-color: #e5e5e5;
-  --background-color: #ffffff;
-  --sidebar-background: #fafafa;
-
-  --sidebar-width: 280px;
-}
-
-
-/* ============================================================
-   GENERAL
-   ============================================================ */
+/*-- scss:rules --*/
 
 body {
-  font-family: "Inter", sans-serif;
-  color: var(--text-color);
-  background: var(--background-color);
-
-  font-size: 15px;
-  line-height: 1.7;
+  font-family: $font-family-sans-serif;
+  line-height: 1.65;
 }
 
-
-/* ============================================================
-   SIDEBAR
-   ============================================================ */
-
-#quarto-sidebar {
-  width: var(--sidebar-width);
-
-  background: var(--sidebar-background);
-
-  border-right: 1px solid var(--border-color);
-
-  padding: 2.5rem 2rem;
-
-  min-height: 100vh;
+h1, h2, h3 {
+  font-family: $font-family-serif;
+  font-weight: 700;
 }
 
-
-/* Sidebar content */
-
-.sidebar-navigation {
-  font-size: 0.9rem;
-}
-
-
-/* ============================================================
-   PROFILE
-   ============================================================ */
-
-/*
-Add this HTML to index.qmd if you want the profile
-to appear in the sidebar:
-
-<div class="profile">
-  <img src="assets/profile.jpg" class="profile-photo">
-  <h1>Prénom Nom</h1>
-  <p class="profile-role">Bioinformatician</p>
-  <p class="profile-location">📍 France</p>
-</div>
-*/
-
+/* --- Profile block on About page --- */
 .profile {
   text-align: center;
-
   margin-bottom: 2rem;
+
+  .profile-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #eee;
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    margin-bottom: 0.15rem;
+  }
+
+  .profile-role {
+    font-size: 1.05rem;
+    color: #666;
+    margin: 0;
+  }
+
+  .profile-location {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 0.15rem;
+  }
 }
 
-
-.profile-photo {
-  width: 150px;
-  height: 150px;
-
-  object-fit: cover;
-
-  border-radius: 50%;
-
-  border: 1px solid var(--border-color);
-
-  margin-bottom: 1.2rem;
-}
-
-
-.profile h1 {
-  font-family: "Libre Baskerville", serif;
-
-  font-size: 1.45rem;
-
-  font-weight: 700;
-
-  color: var(--heading-color);
-
-  margin-bottom: 0.4rem;
-}
-
-
-.profile-role {
-  color: var(--muted-color);
-
-  font-size: 0.9rem;
-
-  margin-bottom: 0.2rem;
-}
-
-
-.profile-location {
-  color: var(--muted-color);
-
-  font-size: 0.85rem;
-}
-
-
-/* ============================================================
-   NAVIGATION
-   ============================================================ */
-
-#quarto-sidebar .sidebar-item {
-  margin: 0.15rem 0;
-}
-
-
-#quarto-sidebar .sidebar-item-text {
-  color: #555;
-
-  font-size: 0.9rem;
-
-  transition: color 0.2s ease;
-}
-
-
-#quarto-sidebar .sidebar-item-text:hover {
-  color: var(--accent-color);
-}
-
-
-#quarto-sidebar .sidebar-item.active
-.sidebar-item-text {
-  color: var(--accent-color);
-
-  font-weight: 600;
-}
-
-
-/* ============================================================
-   MAIN CONTENT
-   ============================================================ */
-
-#quarto-content {
-  max-width: 1050px;
-
-  margin: 0 auto;
-
-  padding: 3.5rem 4rem;
-}
-
-
-main.content {
-  max-width: 850px;
-}
-
-
-/* ============================================================
-   HEADINGS
-   ============================================================ */
-
-h1,
-h2,
-h3,
-h4 {
-  font-family: "Libre Baskerville", serif;
-
-  color: var(--heading-color);
-
-  font-weight: 400;
-}
-
-
-h1 {
-  font-size: 2.2rem;
-
-  margin-bottom: 2rem;
-}
-
-
-h2 {
-  font-size: 1.55rem;
-
-  margin-top: 3rem;
-
-  padding-bottom: 0.5rem;
-
-  border-bottom: 1px solid var(--border-color);
-}
-
-
-h3 {
-  font-size: 1.2rem;
-
-  margin-top: 2rem;
-}
-
-
-h4 {
-  font-size: 1rem;
-
-  font-weight: 700;
-}
-
-
-/* ============================================================
-   LINKS
-   ============================================================ */
-
-a {
-  color: var(--accent-color);
-
-  text-decoration: none;
-}
-
-
-a:hover {
-  color: var(--accent-hover);
-
-  text-decoration: underline;
-}
-
-
-/* ============================================================
-   INTRO / HERO
-   ============================================================ */
-
-.hero-intro {
-  font-size: 1.15rem;
-
-  line-height: 1.8;
-
-  color: #555;
-
-  max-width: 750px;
-
-  margin-bottom: 3rem;
-}
-
-
-/* ============================================================
-   PROJECT CARDS
-   ============================================================ */
-
-.project-grid {
-  display: grid;
-
-  grid-template-columns: repeat(2, 1fr);
-
-  gap: 1.5rem;
-
-  margin-top: 2rem;
-}
-
-
-.project-card {
-  border: 1px solid var(--border-color);
-
-  padding: 1.5rem;
-
-  background: white;
-
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
-}
-
-
-.project-card:hover {
-  transform: translateY(-3px);
-
-  border-color: #c8d8d4;
-
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
-}
-
-
-.project-card h3 {
-  margin-top: 0;
-
-  font-size: 1.15rem;
-}
-
-
-.project-card p {
-  font-size: 0.9rem;
-
-  color: #666;
-}
-
-
-/* ============================================================
-   TAGS
-   ============================================================ */
-
-.tag {
-  display: inline-block;
-
-  background: #edf5f2;
-
-  color: var(--accent-color);
-
-  border-radius: 3px;
-
-  padding: 0.2rem 0.55rem;
-
-  margin: 0.15rem;
-
-  font-size: 0.75rem;
-
-  font-family: "Inter", sans-serif;
-}
-
-
-/* ============================================================
-   PUBLICATIONS
-   ============================================================ */
-
-.publication {
-  margin-bottom: 1.8rem;
-}
-
-
-.publication-title {
-  font-weight: 600;
-
-  color: var(--heading-color);
-}
-
-
-.publication-meta {
-  font-size: 0.85rem;
-
-  color: var(--muted-color);
-}
-
-
-/* ============================================================
-   NEWS
-   ============================================================ */
-
-.news-item {
-  display: grid;
-
-  grid-template-columns: 90px 1fr;
-
-  gap: 1rem;
-
-  margin-bottom: 1rem;
-}
-
-
-.news-date {
-  color: var(--muted-color);
-
-  font-size: 0.85rem;
-}
-
-
-/* ============================================================
-   CODE
-   ============================================================ */
-
-code {
-  color: var(--accent-color);
-
-  background: #f3f6f5;
-
-  padding: 0.15rem 0.35rem;
-
-  border-radius: 3px;
-}
-
-
-pre {
-  border: 1px solid var(--border-color);
-
+/* --- News list on About page --- */
+.news-list {
+  background: $sidebar-bg;
+  border-left: 3px solid $link-color;
+  padding: 0.75rem 1rem;
   border-radius: 4px;
 }
 
-
-/* ============================================================
-   BLOCKQUOTES
-   ============================================================ */
-
-blockquote {
-  border-left: 3px solid var(--accent-color);
-
-  padding-left: 1.2rem;
-
-  color: #666;
-
-  font-style: italic;
+/* --- CV page --- */
+.cv-download {
+  margin-bottom: 1.5rem;
 }
-
-
-/* ============================================================
-   TABLES
-   ============================================================ */
-
-table {
+.btn-download {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid $link-color;
+  border-radius: 4px;
+  color: $link-color;
+  text-decoration: none;
   font-size: 0.9rem;
 }
-
-
-th {
-  font-weight: 600;
-
-  color: var(--heading-color);
+.btn-download:hover {
+  background: $link-color;
+  color: #fff;
 }
 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 2rem;
+  margin: 1rem 0 1.5rem 0;
 
-/* ============================================================
-   FOOTER
-   ============================================================ */
-
-.nav-footer {
-  border-top: 1px solid var(--border-color);
-
-  color: var(--muted-color);
-
-  font-size: 0.8rem;
-}
-
-
-/* ============================================================
-   MOBILE
-   ============================================================ */
-
-@media (max-width: 991px) {
-
-  #quarto-sidebar {
-    width: 100%;
-
-    min-height: auto;
-
-    border-right: none;
-
-    border-bottom: 1px solid var(--border-color);
-
-    padding: 1.5rem;
+  dt {
+    font-weight: 700;
   }
+}
 
+/* --- Sidebar --- */
+#quarto-sidebar {
+  background: $sidebar-bg;
+}
 
-  .profile {
+/* --- Publications list --- */
+#refs {
+  p {
     margin-bottom: 1rem;
+    padding-left: 1.5em;
+    text-indent: -1.5em;
   }
-
-
-  .profile-photo {
-    width: 100px;
-    height: 100px;
-  }
-
-
-  #quarto-content {
-    padding: 2rem 1.5rem;
-  }
-
-
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
 }
 
-
-/* ============================================================
-   DARK MODE
-   ============================================================ */
-
-[data-bs-theme="dark"] {
-
-  --text-color: #d8dedb;
-
-  --heading-color: #f0f3f1;
-
-  --muted-color: #9aa7a2;
-
-  --background-color: #151918;
-
-  --sidebar-background: #111514;
-
-  --border-color: #303936;
-
-  --accent-color: #62b5a2;
-
-  --accent-hover: #86cdbd;
+/* --- Listing cards (Projects / Blog) --- */
+.quarto-grid-item {
+  border-radius: 6px;
+  overflow: hidden;
+  transition: box-shadow 0.15s ease-in-out;
+}
+.quarto-grid-item:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
-
-[data-bs-theme="dark"] .project-card {
-  background: #1b211f;
-}
-
-
-[data-bs-theme="dark"] code {
-  background: #202925;
-}
-
-
-[data-bs-theme="dark"] .tag {
-  background: #20332e;
+/* --- Footer --- */
+.nav-footer {
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: #888;
 }

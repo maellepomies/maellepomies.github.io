@@ -1,0 +1,28 @@
+---
+title: "RNA-seq differential expression analysis"
+subtitle: "End-to-end bulk RNA-seq pipeline"
+description: "End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment."
+date: 2026-02-10
+categories: [R, DESeq2, Bioconductor, ggplot2]
+image: ../assets/project-placeholder.png
+---
+
+## Overview
+
+Short summary of the project: dataset, biological question, and main outcome.
+
+## Methods
+
+- Read quality control and trimming
+- Alignment / pseudo-alignment and quantification
+- Differential expression with `DESeq2`
+- Functional enrichment analysis
+- Visualization with `ggplot2`
+
+## Results
+
+Describe the key results here.
+
+## Links
+
+- [Code repository](https://github.com/maellepomies)
