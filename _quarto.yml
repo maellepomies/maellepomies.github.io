@@ -1,0 +1,62 @@
+project:
+  type: website
+
+website:
+  title: "Prénom Nom"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+      - href: publications.qmd
+        text: Publications
+      - href: posts.qmd
+        text: Blog
+      - href: cv.qmd
+        text: CV
+
+    right:
+      - icon: github
+        href: https://github.com/USERNAME
+      - icon: linkedin
+        href: https://www.linkedin.com/in/USERNAME/
+
+  sidebar:
+    style: "floating"
+    contents:
+      - index.qmd
+      - projects.qmd
+      - publications.qmd
+      - posts.qmd
+      - cv.qmd
+
+  page-footer:
+    left: |
+      © 2026 Prénom Nom
+    right: |
+      Built with [Quarto](https://quarto.org/)
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+
+    toc: false
+    page-layout: article
+
+    html-math-method: katex
+
+    smooth-scroll: true
+
+    link-external-newwindow: true
+
+    code-fold: true
+    code-tools: true
+
+    fig-align: center
+
+execute:
+  freeze: auto
