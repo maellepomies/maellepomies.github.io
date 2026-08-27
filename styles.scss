@@ -1,123 +1,370 @@
 /*-- scss:defaults --*/
-$theme: "cosmo" !default;
 
-$body-bg: #ffffff;
-$body-color: #2b2b2b;
-$link-color: #2c5f9e;
-$navbar-bg: #ffffff;
-$navbar-fg: #2b2b2b;
-$sidebar-bg: #f7f8fa;
-$font-family-sans-serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
-$font-family-serif: Georgia, "Times New Roman", serif;
-$presentation-heading-font: $font-family-serif;
+$body-bg: #fff;
+$body-color: #333;
+$link-color: #0056b3;
+
+$font-family-sans-serif:
+  "Helvetica Neue",
+  Helvetica,
+  Arial,
+  sans-serif;
+
 
 /*-- scss:rules --*/
 
 body {
   font-family: $font-family-sans-serif;
-  line-height: 1.65;
+  color: #333;
+  background: #fff;
+  line-height: 1.6;
 }
 
-h1, h2, h3 {
-  font-family: $font-family-serif;
-  font-weight: 700;
+
+/* ==========================================
+   TOP NAVBAR
+   ========================================== */
+
+.navbar {
+  height: 70px;
+
+  background: #fff !important;
+
+  border-bottom: 1px solid #e5e5e5;
+
+  box-shadow: none;
 }
 
-/* --- Profile block on About page --- */
-.profile {
+.navbar-brand {
+  display: none;
+}
+
+.navbar-nav .nav-link {
+  color: #555 !important;
+
+  font-size: 15px;
+
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #000 !important;
+}
+
+
+/* ==========================================
+   PAGE LAYOUT
+   ========================================== */
+
+#quarto-content {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 45px 40px 80px 40px;
+
+  display: block;
+}
+
+
+/* ==========================================
+   ACADEMIC PAGES LEFT COLUMN
+   ========================================== */
+
+.academic-sidebar {
+
+  position: absolute;
+
+  width: 250px;
+
+  margin-left: 0;
+
+  padding-right: 40px;
+
   text-align: center;
-  margin-bottom: 2rem;
 
-  .profile-photo {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #eee;
-    margin-bottom: 0.75rem;
-  }
-
-  h1 {
-    margin-bottom: 0.15rem;
-  }
-
-  .profile-role {
-    font-size: 1.05rem;
-    color: #666;
-    margin: 0;
-  }
-
-  .profile-location {
-    font-size: 0.9rem;
-    color: #888;
-    margin-top: 0.15rem;
-  }
+  color: #444;
 }
 
-/* --- News list on About page --- */
-.news-list {
-  background: $sidebar-bg;
-  border-left: 3px solid $link-color;
-  padding: 0.75rem 1rem;
-  border-radius: 4px;
+
+/* PHOTO */
+
+.academic-photo {
+
+  width: 190px;
+  height: 190px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  display: block;
+
+  margin: 0 auto 20px auto;
+
 }
 
-/* --- CV page --- */
-.cv-download {
-  margin-bottom: 1.5rem;
-}
-.btn-download {
-  display: inline-block;
-  padding: 0.4rem 0.9rem;
-  border: 1px solid $link-color;
-  border-radius: 4px;
-  color: $link-color;
-  text-decoration: none;
-  font-size: 0.9rem;
-}
-.btn-download:hover {
-  background: $link-color;
-  color: #fff;
+
+/* NAME */
+
+.academic-sidebar h1 {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 27px;
+
+  font-weight: normal;
+
+  margin: 0 0 8px 0;
+
+  color: #222;
+
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.75rem 2rem;
-  margin: 1rem 0 1.5rem 0;
 
-  dt {
-    font-weight: 700;
-  }
+/* POSITION */
+
+.academic-position {
+
+  font-size: 16px;
+
+  color: #666;
+
+  margin: 0 0 4px 0;
+
 }
 
-/* --- Sidebar --- */
-#quarto-sidebar {
-  background: $sidebar-bg;
-}
 
-/* --- Publications list --- */
-#refs {
-  p {
-    margin-bottom: 1rem;
-    padding-left: 1.5em;
-    text-indent: -1.5em;
-  }
-}
+/* LOCATION */
 
-/* --- Listing cards (Projects / Blog) --- */
-.quarto-grid-item {
-  border-radius: 6px;
-  overflow: hidden;
-  transition: box-shadow 0.15s ease-in-out;
-}
-.quarto-grid-item:hover {
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-}
+.academic-location {
 
-/* --- Footer --- */
-.nav-footer {
-  border-top: 1px solid #eee;
-  font-size: 0.85rem;
+  font-size: 14px;
+
   color: #888;
+
+  margin: 0 0 20px 0;
+
+}
+
+
+/* SOCIAL LINKS */
+
+.academic-links {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+
+}
+
+.academic-links a {
+
+  color: #555;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+}
+
+.academic-links a:hover {
+
+  color: $link-color;
+
+  text-decoration: underline;
+
+}
+
+.academic-links i {
+
+  margin-right: 5px;
+
+}
+
+
+/* ==========================================
+   MAIN ARTICLE
+   ========================================== */
+
+main.content {
+
+  margin-left: 310px;
+
+  max-width: 780px;
+
+}
+
+
+/* ==========================================
+   HEADINGS
+   ========================================== */
+
+main.content h1 {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 34px;
+
+  font-weight: normal;
+
+  color: #222;
+
+  margin-top: 0;
+
+  margin-bottom: 25px;
+
+}
+
+main.content h2 {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 25px;
+
+  font-weight: normal;
+
+  color: #222;
+
+  margin-top: 45px;
+
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid #eee;
+
+}
+
+main.content h3 {
+
+  font-size: 19px;
+
+  color: #333;
+
+}
+
+
+/* ==========================================
+   LINKS
+   ========================================== */
+
+a {
+
+  color: $link-color;
+
+}
+
+a:hover {
+
+  color: #003d7a;
+
+}
+
+
+/* ==========================================
+   NEWS
+   ========================================== */
+
+.news-list {
+
+  border-left: 3px solid #ddd;
+
+  padding: 10px 20px;
+
+  margin: 20px 0;
+
+  background: #fafafa;
+
+}
+
+
+/* ==========================================
+   PROJECT CARDS
+   ========================================== */
+
+.quarto-grid-item {
+
+  border: 1px solid #ddd;
+
+  border-radius: 3px;
+
+  box-shadow: none;
+
+}
+
+.quarto-grid-item:hover {
+
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.nav-footer {
+
+  border-top: 1px solid #eee;
+
+  font-size: 13px;
+
+  color: #888;
+
+}
+
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 991px) {
+
+  .academic-sidebar {
+
+    position: relative;
+
+    width: auto;
+
+    margin: 0 auto 40px auto;
+
+    padding: 0;
+
+  }
+
+  main.content {
+
+    margin-left: 0;
+
+    max-width: 100%;
+
+  }
+
+  #quarto-content {
+
+    padding: 30px 20px 60px 20px;
+
+  }
+
+  .academic-photo {
+
+    width: 150px;
+    height: 150px;
+
+  }
+
 }

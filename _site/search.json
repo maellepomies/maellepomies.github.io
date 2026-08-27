@@ -1,0 +1,233 @@
+[
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "All publications below are pulled automatically from publications.bib, formatted in APA style.\nTo add a new publication: open publications.bib, add a new BibTeX entry (get it from your journal, Google Scholar “Cite → BibTeX”, or Zotero), and re-render the site — no need to touch this page."
+  },
+  {
+    "objectID": "publications.html#selected-publications",
+    "href": "publications.html#selected-publications",
+    "title": "Publications",
+    "section": "Selected publications",
+    "text": "Selected publications\n\n\nNom, P. (2025). Title of a conference paper. Proceedings of the Example Conference, 1–8. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., Autre, A., & Encore, U. (2024). Title of an earlier publication. Another Journal, 2, 100–115. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., & Coauteur, D. (2026). Title of your first publication. Journal Name, 1(1), 1–10. https://doi.org/10.xxxx/xxxxx"
+  },
+  {
+    "objectID": "projects/workflows.html",
+    "href": "projects/workflows.html",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "",
+    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
+  },
+  {
+    "objectID": "projects/workflows.html#overview",
+    "href": "projects/workflows.html#overview",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "",
+    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
+  },
+  {
+    "objectID": "projects/workflows.html#methods",
+    "href": "projects/workflows.html#methods",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Methods",
+    "text": "Methods\n\nPipeline design with Nextflow / Snakemake\nContainerization with Docker\nVersion control and CI with Git / GitHub Actions"
+  },
+  {
+    "objectID": "projects/workflows.html#results",
+    "href": "projects/workflows.html#results",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Results",
+    "text": "Results\nDescribe the key results or impact (e.g. reduced runtime, easier reuse across projects)."
+  },
+  {
+    "objectID": "projects/workflows.html#links",
+    "href": "projects/workflows.html#links",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "projects/rnaseq.html",
+    "href": "projects/rnaseq.html",
+    "title": "RNA-seq differential expression analysis",
+    "section": "",
+    "text": "Short summary of the project: dataset, biological question, and main outcome."
+  },
+  {
+    "objectID": "projects/rnaseq.html#overview",
+    "href": "projects/rnaseq.html#overview",
+    "title": "RNA-seq differential expression analysis",
+    "section": "",
+    "text": "Short summary of the project: dataset, biological question, and main outcome."
+  },
+  {
+    "objectID": "projects/rnaseq.html#methods",
+    "href": "projects/rnaseq.html#methods",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Methods",
+    "text": "Methods\n\nRead quality control and trimming\nAlignment / pseudo-alignment and quantification\nDifferential expression with DESeq2\nFunctional enrichment analysis\nVisualization with ggplot2"
+  },
+  {
+    "objectID": "projects/rnaseq.html#results",
+    "href": "projects/rnaseq.html#results",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here."
+  },
+  {
+    "objectID": "projects/rnaseq.html#links",
+    "href": "projects/rnaseq.html#links",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "posts/premier-billet/index.html",
+    "href": "posts/premier-billet/index.html",
+    "title": "Welcome to my blog",
+    "section": "",
+    "text": "This is the first post on my new website, built with Quarto.\nI’ll use this space to write short notes about bioinformatics projects, tools I’m learning, and things I want to document for future reference."
+  },
+  {
+    "objectID": "posts/premier-billet/index.html#why-quarto",
+    "href": "posts/premier-billet/index.html#why-quarto",
+    "title": "Welcome to my blog",
+    "section": "Why Quarto?",
+    "text": "Why Quarto?\n\nNative support for R and Python code chunks\nEasy to keep publications and CV up to date\nBuilt-in blog listing (this page!) with almost no configuration\n\nTo add a new post, create a new folder under posts/ with an index.qmd file inside, following the same structure as this one."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "📄 Download CV as PDF"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nPhD in Bioinformatics — University name 2024 – present : Short description of the thesis topic and main methods used.\nMSc in Bioinformatics / Computational Biology — University name 2022 – 2024 : Short description — relevant coursework, master’s thesis topic.\nBSc in Biology / Life Sciences — University name 2019 – 2022 : Short description."
+  },
+  {
+    "objectID": "cv.html#research-work-experience",
+    "href": "cv.html#research-work-experience",
+    "title": "CV",
+    "section": "Research & work experience",
+    "text": "Research & work experience\nResearch position / internship title — Lab or company name 2024 – present : - Brief bullet describing the main contribution - Another bullet with a concrete result or method used - Tools: R, Python, Nextflow\nPrevious position / internship title — Lab or company name 2023 : - Brief bullet describing the main contribution - Tools: Bioconductor, Seurat, DESeq2"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\n\n\nProgramming\n\nR · Python · Bash · Git\n\nBioinformatics\n\nRNA-seq · scRNA-seq · Bioconductor · Nextflow · Snakemake\n\nData & stats\n\nStatistical modeling · Data visualization (ggplot2, matplotlib) · Reproducible research\n\nOther\n\nLinux/HPC · Docker · Quarto/R Markdown"
+  },
+  {
+    "objectID": "cv.html#awards-funding",
+    "href": "cv.html#awards-funding",
+    "title": "CV",
+    "section": "Awards & funding",
+    "text": "Awards & funding\n\nYear — Name of award, fellowship, or grant, awarding body."
+  },
+  {
+    "objectID": "cv.html#teaching-mentoring",
+    "href": "cv.html#teaching-mentoring",
+    "title": "CV",
+    "section": "Teaching & mentoring",
+    "text": "Teaching & mentoring\n\nYear — Role (e.g. teaching assistant), course name, institution."
+  },
+  {
+    "objectID": "cv.html#talks-presentations",
+    "href": "cv.html#talks-presentations",
+    "title": "CV",
+    "section": "Talks & presentations",
+    "text": "Talks & presentations\n\nYear — “Title of the talk”, Conference/Event name, location."
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "CV",
+    "section": "Languages",
+    "text": "Languages\n\nFrench — Native\nEnglish — Fluent\n\n\nFull CV also available as PDF."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About me",
+    "section": "",
+    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "About me",
+    "section": "Research interests",
+    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "About me",
+    "section": "News",
+    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "About me",
+    "section": "Contact",
+    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to my blog\n\n\n\nmeta\n\nquarto\n\n\n\nFirst post — how this site is built and what to expect here.\n\n\n\n\n\nAug 26, 2026\n\n1 min\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/single-cell.html",
+    "href": "projects/single-cell.html",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/single-cell.html#overview",
+    "href": "projects/single-cell.html#overview",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/single-cell.html#methods",
+    "href": "projects/single-cell.html#methods",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Methods",
+    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
+  },
+  {
+    "objectID": "projects/single-cell.html#results",
+    "href": "projects/single-cell.html#results",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
+  },
+  {
+    "objectID": "projects/single-cell.html#links",
+    "href": "projects/single-cell.html#links",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Links",
+    "text": "Links\n\nCode repository\nReport / notebook"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nSingle-cell RNA-seq analysis\n\n\nCell population characterization from scRNA-seq data\n\n\n\nR\n\nSeurat\n\nscRNA-seq\n\nBioconductor\n\n\n\nAnalysis and characterization of cell populations using single-cell transcriptomic data.\n\n\n\n\n\nNo matching items"
+  }
+]
