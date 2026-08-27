@@ -88,56 +88,42 @@
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "📄 Download CV as PDF"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "CV",
-    "section": "Education",
-    "text": "Education\nPhD in Bioinformatics — University name 2024 – present : Short description of the thesis topic and main methods used.\nMSc in Bioinformatics / Computational Biology — University name 2022 – 2024 : Short description — relevant coursework, master’s thesis topic.\nBSc in Biology / Life Sciences — University name 2019 – 2022 : Short description."
+    "text": "📄 Download French CV as PDF"
   },
   {
     "objectID": "cv.html#research-work-experience",
     "href": "cv.html#research-work-experience",
     "title": "CV",
     "section": "Research & work experience",
-    "text": "Research & work experience\nResearch position / internship title — Lab or company name 2024 – present : - Brief bullet describing the main contribution - Another bullet with a concrete result or method used - Tools: R, Python, Nextflow\nPrevious position / internship title — Lab or company name 2023 : - Brief bullet describing the main contribution - Tools: Bioconductor, Seurat, DESeq2"
+    "text": "Research & work experience\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE, Grand Est — Nancy\n12/2025 – 01/2027 · 14 months\nPEPR FairCarboN – CANETE Project\n\nDevelopment of a tool and bioinformatics pipeline for functional inference from fungal ITS data.\nAnalysis of bacterial and fungal omics data.\n\n\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE — Castanet-Tolosan\n09/2025 – 11/2025 · 3 months\n\nComparison of long-read and short-read sequencing data.\nDevelopment of the new website for the FROGS software.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nINRAE — Castanet-Tolosan\n01/2025 – 07/2025 · 6 months\n\nStudy of bacterial species transmission from maternal fecal microbiota to offspring microbiota in pigs.\nAnalysis of long-read amplicon sequencing data targeting the 16S–ITS–23S operon.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nCRBE — CNRS, Toulouse\n07/2024 – 08/2024 · 6 weeks\n\nDevelopment of an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.\n\n\n\n\n\n\n\n\nYouth Activity Leader\nCentre de Loisirs Le Sequestre — Tarn\nSummer 2020 – 2023"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nMSc in Bioinformatics and Environmental Genomics (BGE) — Paul Sabatier University – Toulouse III\n2023 – 2025\n: Master’s degree focused on bioinformatics, genomics and environmental biology.\nBSc in Biodiversity and Ecosystem Biology (BBE) — Paul Sabatier University – Toulouse III\n2020 – 2023\n: Bachelor’s degree in biodiversity, ecology and ecosystem biology.\nScientific Baccalaureate — Lycée Bellevue, Albi\n2020\nBAFA – French Certificate of Aptitude for Youth Activity Leaders — France\n2020"
   },
   {
     "objectID": "cv.html#skills",
     "href": "cv.html#skills",
     "title": "CV",
     "section": "Skills",
-    "text": "Skills\n\n\nProgramming\n\nR · Python · Bash · Git\n\nBioinformatics\n\nRNA-seq · scRNA-seq · Bioconductor · Nextflow · Snakemake\n\nData & stats\n\nStatistical modeling · Data visualization (ggplot2, matplotlib) · Reproducible research\n\nOther\n\nLinux/HPC · Docker · Quarto/R Markdown"
-  },
-  {
-    "objectID": "cv.html#awards-funding",
-    "href": "cv.html#awards-funding",
-    "title": "CV",
-    "section": "Awards & funding",
-    "text": "Awards & funding\n\nYear — Name of award, fellowship, or grant, awarding body."
-  },
-  {
-    "objectID": "cv.html#teaching-mentoring",
-    "href": "cv.html#teaching-mentoring",
-    "title": "CV",
-    "section": "Teaching & mentoring",
-    "text": "Teaching & mentoring\n\nYear — Role (e.g. teaching assistant), course name, institution."
+    "text": "Skills\n\n\nProgramming\n\nR · Python · Bash · Git · HTML\n\nBioinformatics\n\nMetabarcoding · RNA-seq · Nextflow · Snakemake\n\nData & stats\n\nData visualization (ggplot2, matplotlib) · Reproducible research · FAIR\n\nOther\n\nLinux/HPC · Quarto/R Markdown"
   },
   {
     "objectID": "cv.html#talks-presentations",
     "href": "cv.html#talks-presentations",
     "title": "CV",
     "section": "Talks & presentations",
-    "text": "Talks & presentations\n\nYear — “Title of the talk”, Conference/Event name, location."
+    "text": "Talks & presentations\n\n2026 — Poster — “FiFi: Functional Inference from Fungal ITS - A bioinformatics tool to infer fungal metagenomes from ITS data.”, JOBIM, Strasbourg.\n2026 — Poster — “Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution.”, JOBIM, Strasbourg."
   },
   {
     "objectID": "cv.html#languages",
     "href": "cv.html#languages",
     "title": "CV",
     "section": "Languages",
-    "text": "Languages\n\nFrench — Native\nEnglish — Fluent\n\n\nFull CV also available as PDF."
+    "text": "Languages\n\nFrench — Native\nEnglish — B1\nItalian _ B1\n\n\nFull CV also available as PDF."
   },
   {
     "objectID": "projects.html",
