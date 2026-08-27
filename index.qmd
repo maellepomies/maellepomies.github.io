@@ -3,7 +3,6 @@ title: "About me"
 ---
 
 <div class="profile">
-  <img src="assets/profile.jpg" class="profile-photo" alt="Profile photo">
 
   <h1>Prénom Nom</h1>
 

@@ -11,34 +11,19 @@ website:
     foreground: "#333333"
 
     left:
-      - href: index.qmd
-        text: About
-
-      - href: cv.qmd
-        text: CV
-
       - href: projects.qmd
         text: Projects
 
       - href: publications.qmd
         text: Publications
 
-      - href: posts.qmd
-        text: Blog
+      - href: cv.qmd
+        text: CV
 
-    right:
-      - icon: github
-        href: https://github.com/maellepomies
-
-      - icon: linkedin
-        href: https://www.linkedin.com/in/USERNAME/
-
-      - icon: envelope
-        href: mailto:your.email@example.com
 
   page-footer:
     left: |
-      © 2026 Prénom Nom
+      © 2026 Maëlle Pomiès
 
 format:
   html:

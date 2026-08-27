@@ -13,6 +13,11 @@ $font-family-sans-serif:
 
 /*-- scss:rules --*/
 
+
+/* ==========================================
+   GLOBAL
+   ========================================== */
+
 body {
   font-family: $font-family-sans-serif;
   color: #333;
@@ -33,10 +38,25 @@ body {
   border-bottom: 1px solid #e5e5e5;
 
   box-shadow: none;
+
+  /*
+     La navbar commence après la sidebar
+  */
+  margin-left: 270px;
 }
+
+
+/* Logo / brand */
 
 .navbar-brand {
   display: none;
+}
+
+
+/* Onglets */
+
+.navbar-nav {
+  margin-left: 0;
 }
 
 .navbar-nav .nav-link {
@@ -52,35 +72,83 @@ body {
   color: #000 !important;
 }
 
+/* ==========================================
+   NAVBAR — MOBILE
+   ========================================== */
 
+@media (max-width: 1199px) {
+
+  .navbar {
+    margin-left: 0;
+  }
+
+}
 /* ==========================================
    PAGE LAYOUT
    ========================================== */
 
+/*
+   Left sidebar  : 270px
+   Gap           : 60px
+   Article       : 780px
+   TOC           : 220px
+*/
+
 #quarto-content {
-  max-width: 1200px;
 
-  margin: 0 auto;
+  max-width: none;
 
-  padding: 45px 40px 80px 40px;
+  margin: 0;
+
+  padding-top: 45px;
+  padding-right: 300px;
+  padding-bottom: 80px;
+  padding-left: 330px;
 
   display: block;
 }
 
 
 /* ==========================================
-   ACADEMIC PAGES LEFT COLUMN
+   LEFT PROFILE
    ========================================== */
+
+#sideprofile {
+
+  position: fixed;
+
+  left: 0;
+  top: 70px;
+
+  width: 270px;
+
+  height: calc(100vh - 70px);
+
+  padding: 45px 25px;
+
+  overflow-y: auto;
+
+  box-sizing: border-box;
+
+  text-align: center;
+
+  background: #fff;
+
+  border-right: 1px solid #eee;
+
+  z-index: 900;
+}
+
+
+/* Profile content */
 
 .academic-sidebar {
 
-  position: absolute;
+  width: 100%;
 
-  width: 250px;
+  margin: 0;
 
-  margin-left: 0;
-
-  padding-right: 40px;
+  padding: 0;
 
   text-align: center;
 
@@ -88,12 +156,15 @@ body {
 }
 
 
-/* PHOTO */
+/* ==========================================
+   PROFILE PHOTO
+   ========================================== */
 
 .academic-photo {
 
-  width: 190px;
-  height: 190px;
+  width: 170px;
+
+  height: 170px;
 
   object-fit: cover;
 
@@ -102,11 +173,12 @@ body {
   display: block;
 
   margin: 0 auto 20px auto;
-
 }
 
 
-/* NAME */
+/* ==========================================
+   PROFILE NAME
+   ========================================== */
 
 .academic-sidebar h1 {
 
@@ -119,40 +191,49 @@ body {
 
   font-weight: normal;
 
+  line-height: 1.2;
+
   margin: 0 0 8px 0;
 
   color: #222;
-
 }
 
 
-/* POSITION */
+/* ==========================================
+   PROFILE POSITION
+   ========================================== */
 
 .academic-position {
 
   font-size: 16px;
 
+  line-height: 1.4;
+
   color: #666;
 
   margin: 0 0 4px 0;
-
 }
 
 
-/* LOCATION */
+/* ==========================================
+   PROFILE LOCATION
+   ========================================== */
 
 .academic-location {
 
   font-size: 14px;
 
+  line-height: 1.4;
+
   color: #888;
 
   margin: 0 0 20px 0;
-
 }
 
 
-/* SOCIAL LINKS */
+/* ==========================================
+   SOCIAL LINKS
+   ========================================== */
 
 .academic-links {
 
@@ -163,7 +244,6 @@ body {
   align-items: center;
 
   gap: 8px;
-
 }
 
 .academic-links a {
@@ -174,6 +254,7 @@ body {
 
   font-size: 14px;
 
+  line-height: 1.4;
 }
 
 .academic-links a:hover {
@@ -181,13 +262,11 @@ body {
   color: $link-color;
 
   text-decoration: underline;
-
 }
 
 .academic-links i {
 
   margin-right: 5px;
-
 }
 
 
@@ -197,10 +276,13 @@ body {
 
 main.content {
 
-  margin-left: 310px;
+  margin-left: 0;
+
+  margin-right: auto;
 
   max-width: 780px;
 
+  width: 100%;
 }
 
 
@@ -219,13 +301,15 @@ main.content h1 {
 
   font-weight: normal;
 
+  line-height: 1.25;
+
   color: #222;
 
   margin-top: 0;
 
   margin-bottom: 25px;
-
 }
+
 
 main.content h2 {
 
@@ -238,22 +322,39 @@ main.content h2 {
 
   font-weight: normal;
 
+  line-height: 1.3;
+
   color: #222;
 
   margin-top: 45px;
 
+  margin-bottom: 20px;
+
   padding-bottom: 8px;
 
   border-bottom: 1px solid #eee;
-
 }
+
 
 main.content h3 {
 
   font-size: 19px;
 
-  color: #333;
+  line-height: 1.4;
 
+  color: #333;
+}
+
+
+/* ==========================================
+   PARAGRAPHS
+   ========================================== */
+
+main.content p {
+
+  margin-top: 0;
+
+  margin-bottom: 1rem;
 }
 
 
@@ -264,13 +365,64 @@ main.content h3 {
 a {
 
   color: $link-color;
-
 }
 
 a:hover {
 
   color: #003d7a;
+}
 
+
+/* ==========================================
+   TABLE OF CONTENTS
+   ========================================== */
+
+#TOC {
+
+  position: fixed;
+
+  top: 115px;
+
+  right: 35px;
+
+  width: 220px;
+
+  max-height: calc(100vh - 150px);
+
+  overflow-y: auto;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+
+/* TOC title */
+
+#TOC .toc-title {
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #333;
+
+  margin-bottom: 10px;
+}
+
+
+/* TOC links */
+
+#TOC a {
+
+  color: #777;
+
+  text-decoration: none;
+}
+
+#TOC a:hover {
+
+  color: $link-color;
 }
 
 
@@ -287,7 +439,6 @@ a:hover {
   margin: 20px 0;
 
   background: #fafafa;
-
 }
 
 
@@ -302,14 +453,28 @@ a:hover {
   border-radius: 3px;
 
   box-shadow: none;
-
 }
 
 .quarto-grid-item:hover {
 
   box-shadow:
     0 3px 12px rgba(0, 0, 0, 0.08);
+}
 
+
+/* ==========================================
+   CODE
+   ========================================== */
+
+pre {
+
+  border: 1px solid #eee;
+
+  border-radius: 4px;
+
+  padding: 15px;
+
+  overflow-x: auto;
 }
 
 
@@ -324,7 +489,102 @@ a:hover {
   font-size: 13px;
 
   color: #888;
+}
 
+
+/* ==========================================
+   LARGE SCREENS
+   ========================================== */
+
+@media (min-width: 1200px) {
+
+  #quarto-content {
+
+    padding-left: 330px;
+
+    padding-right: 300px;
+  }
+
+  #sideprofile {
+
+    display: block;
+  }
+
+  main.content {
+
+    max-width: 780px;
+  }
+
+  #TOC {
+
+    display: block;
+  }
+}
+
+
+/* ==========================================
+   MEDIUM SCREENS
+   ========================================== */
+
+@media (max-width: 1199px) {
+
+  /*
+     On medium screens the fixed sidebar
+     becomes a normal block.
+  */
+
+  #sideprofile {
+
+    position: relative;
+
+    top: auto;
+
+    left: auto;
+
+    width: 100%;
+
+    height: auto;
+
+    padding: 30px 20px;
+
+    border-right: none;
+
+    border-bottom: 1px solid #eee;
+
+    overflow: visible;
+  }
+
+
+  #quarto-content {
+
+    padding: 35px 30px 60px 30px;
+  }
+
+
+  main.content {
+
+    max-width: 780px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+  }
+
+
+  #TOC {
+
+    position: static;
+
+    width: auto;
+
+    max-width: 780px;
+
+    max-height: none;
+
+    margin: 40px auto 0 auto;
+
+    overflow: visible;
+  }
 }
 
 
@@ -334,36 +594,766 @@ a:hover {
 
 @media (max-width: 991px) {
 
-  .academic-sidebar {
+  .navbar {
 
-    position: relative;
+    height: auto;
 
-    width: auto;
-
-    margin: 0 auto 40px auto;
-
-    padding: 0;
-
+    min-height: 60px;
   }
 
-  main.content {
 
-    margin-left: 0;
+  #sideprofile {
 
-    max-width: 100%;
-
+    padding: 30px 20px;
   }
+
 
   #quarto-content {
 
     padding: 30px 20px 60px 20px;
-
   }
+
+
+  main.content {
+
+    max-width: 100%;
+
+    width: 100%;
+  }
+
+
+  main.content h1 {
+
+    font-size: 30px;
+  }
+
+
+  main.content h2 {
+
+    font-size: 23px;
+
+    margin-top: 35px;
+  }
+
 
   .academic-photo {
 
     width: 150px;
+
     height: 150px;
+  }
+
+
+  #TOC {
+
+    margin-top: 30px;
+
+    font-size: 14px;
+  }
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+   ========================================== */
+
+@media (max-width: 576px) {
+
+  #quarto-content {
+
+    padding: 25px 15px 50px 15px;
+  }
+
+
+  #sideprofile {
+
+    padding: 25px 15px;
+  }
+
+
+  .academic-photo {
+
+    width: 130px;
+
+    height: 130px;
+  }
+
+
+  .academic-sidebar h1 {
+
+    font-size: 24px;
+  }
+
+
+  .academic-position {
+
+    font-size: 15px;
+  }
+
+
+  main.content h1 {
+
+    font-size: 28px;
+  }
+
+
+  main.content h2 {
+
+    font-size: 21px;
+  }
+}
+
+.academic-links {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+  padding-left: 25px;
+}
+
+
+.academic-links a {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  color: #555;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  line-height: 1.4;
+}
+
+
+.academic-links a:hover {
+
+  color: $link-color;
+
+  text-decoration: none;
+}
+
+
+.academic-links img {
+
+  width: 27px;
+
+  height: 27px;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+.academic-links span {
+
+  display: inline-block;
+}
+
+
+/* ==========================================
+   EXPERIENCE TIMELINE
+   ========================================== */
+
+.experience-timeline {
+  position: relative;
+
+  margin: 35px 0 50px 0;
+
+  padding-left: 32px;
+}
+
+
+/* Vertical line */
+
+.experience-timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+
+  width: 1px;
+
+  background: #d9d9d9;
+}
+
+
+/* Individual experience */
+
+.experience-item {
+  position: relative;
+
+  margin-bottom: 38px;
+}
+
+
+/* Dot */
+
+.experience-dot {
+  position: absolute;
+
+  left: -32px;
+  top: 7px;
+
+  width: 11px;
+  height: 11px;
+
+  background: #fff;
+
+  border: 2px solid #555;
+
+  border-radius: 50%;
+
+  box-sizing: border-box;
+
+  z-index: 2;
+}
+
+
+/* Experience content */
+
+.experience-content {
+  position: relative;
+}
+
+
+/* Job title */
+
+.experience-content strong {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 19px;
+
+  font-weight: normal;
+
+  color: #222;
+}
+
+
+/* Institution */
+
+.experience-content em {
+  color: #666;
+
+  font-style: italic;
+}
+
+
+/* Date */
+
+.experience-date {
+  display: block;
+
+  margin-top: 3px;
+  margin-bottom: 12px;
+
+  font-size: 13px;
+
+  color: #888;
+}
+
+
+/* Project name */
+
+.experience-content p strong {
+  font-family: $font-family-sans-serif;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #444;
+}
+
+
+/* Description list */
+
+.experience-content ul {
+  margin-top: 8px;
+
+  margin-bottom: 0;
+
+  padding-left: 20px;
+}
+
+
+.experience-content li {
+  margin-bottom: 5px;
+
+  font-size: 14px;
+
+  color: #444;
+}
+
+
+/* Hover effect */
+
+.experience-item:hover .experience-dot {
+  background: $link-color;
+
+  border-color: $link-color;
+}
+
+
+.experience-item:hover .experience-content strong {
+  color: $link-color;
+}
+
+
+/* ==========================================
+   EXPERIENCE TIMELINE — MOBILE
+   ========================================== */
+
+@media (max-width: 991px) {
+
+  .experience-timeline {
+    padding-left: 28px;
+  }
+
+  .experience-timeline::before {
+    left: 5px;
+  }
+
+  .experience-dot {
+    left: -28px;
+  }
+
+  .experience-item {
+    margin-bottom: 32px;
+  }
+
+}
+
+/* ==========================================
+   PROJECTS LAYOUT
+   ========================================== */
+
+.quarto-listing {
+
+  padding-right: 260px;
+
+}
+
+
+/* ==========================================
+   PROJECT CARDS
+   ========================================== */
+
+.quarto-grid-item {
+
+  cursor: pointer;
+
+  border: 1px solid #e5e5e5;
+
+  border-radius: 4px;
+
+  background: #fff;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+}
+
+
+.quarto-grid-item:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* Project image */
+
+.quarto-grid-item img {
+
+  object-fit: cover;
+
+}
+
+
+/* Project title */
+
+.quarto-grid-item .listing-title {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 21px;
+
+  font-weight: normal;
+
+  color: #222;
+
+}
+
+
+/* Project subtitle */
+
+.quarto-grid-item .listing-subtitle {
+
+  color: #777;
+
+  font-size: 14px;
+
+}
+
+
+/* Project description */
+
+.quarto-grid-item .listing-description {
+
+  color: #666;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+
+}
+
+
+/* ==========================================
+   CATEGORIES
+   ========================================== */
+
+/*
+   Quarto generates the category filter.
+   We move it visually to the right.
+*/
+
+.quarto-listing-category {
+
+  position: fixed;
+
+  right: 35px;
+
+  top: 120px;
+
+  width: 190px;
+
+  padding-left: 20px;
+
+  border-left: 1px solid #eee;
+
+}
+
+
+.quarto-listing-category-title {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 19px;
+
+  font-weight: normal;
+
+  color: #222;
+
+  margin-bottom: 15px;
+
+}
+
+
+.quarto-listing-category a {
+
+  display: block;
+
+  color: #777;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  margin-bottom: 8px;
+
+}
+
+
+.quarto-listing-category a:hover {
+
+  color: $link-color;
+
+}
+
+
+/* ==========================================
+   PROJECT MODAL
+   ========================================== */
+
+.project-modal {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 10000;
+
+  display: none;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 30px;
+
+  background:
+    rgba(0, 0, 0, 0.45);
+
+}
+
+
+.project-modal.open {
+
+  display: flex;
+
+}
+
+
+/* Modal window */
+
+.project-modal-content {
+
+  position: relative;
+
+  width: 100%;
+
+  max-width: 850px;
+
+  max-height: 85vh;
+
+  overflow-y: auto;
+
+  padding: 50px;
+
+  background: #fff;
+
+  border-radius: 5px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* ==========================================
+   CLOSE BUTTON
+   ========================================== */
+
+.project-modal-close {
+
+  position: absolute;
+
+  top: 15px;
+
+  right: 20px;
+
+  width: 35px;
+
+  height: 35px;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #777;
+
+  font-size: 30px;
+
+  font-weight: 300;
+
+  line-height: 35px;
+
+  cursor: pointer;
+
+}
+
+
+.project-modal-close:hover {
+
+  color: #111;
+
+}
+
+
+/* ==========================================
+   MODAL CONTENT
+   ========================================== */
+
+.project-modal-body h1 {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 32px;
+
+  font-weight: normal;
+
+  color: #222;
+
+  margin-top: 0;
+
+  margin-bottom: 8px;
+
+}
+
+
+.project-modal-body h2 {
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 23px;
+
+  font-weight: normal;
+
+  color: #222;
+
+  margin-top: 35px;
+
+  margin-bottom: 15px;
+
+  padding-bottom: 7px;
+
+  border-bottom: 1px solid #eee;
+
+}
+
+
+.project-modal-body {
+
+  font-size: 15px;
+
+  line-height: 1.7;
+
+  color: #444;
+
+}
+
+
+.project-modal-body img {
+
+  max-width: 100%;
+
+  height: auto;
+
+}
+
+
+.project-modal-body a {
+
+  color: $link-color;
+
+}
+
+
+/* ==========================================
+   PREVENT BACKGROUND SCROLL
+   ========================================== */
+
+body.modal-open {
+
+  overflow: hidden;
+
+}
+
+
+/* Loading */
+
+.project-loading {
+
+  text-align: center;
+
+  color: #888;
+
+  padding: 60px 0;
+
+}
+
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+  .quarto-listing {
+
+    padding-right: 0;
+
+  }
+
+
+  .quarto-listing-category {
+
+    position: static;
+
+    width: auto;
+
+    margin-bottom: 30px;
+
+    padding-left: 0;
+
+    padding-bottom: 20px;
+
+    border-left: none;
+
+    border-bottom: 1px solid #eee;
+
+  }
+
+
+  .quarto-listing-category a {
+
+    display: inline-block;
+
+    margin-right: 15px;
+
+  }
+
+
+  .project-modal {
+
+    padding: 15px;
+
+  }
+
+
+  .project-modal-content {
+
+    max-height: 90vh;
+
+    padding: 40px 25px 30px 25px;
 
   }
 

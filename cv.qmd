@@ -5,68 +5,128 @@ toc-location: right
 ---
 
 ::: {.cv-download}
-[📄 Download CV as PDF](cv.pdf){.btn-download}
+[📄 Download French CV as PDF](CV_Maelle_Pomies.pdf){.btn-download}
 :::
-
-## Education
-
-**PhD in Bioinformatics** — *University name*
-2024 – present
-: Short description of the thesis topic and main methods used.
-
-**MSc in Bioinformatics / Computational Biology** — *University name*
-2022 – 2024
-: Short description — relevant coursework, master's thesis topic.
-
-**BSc in Biology / Life Sciences** — *University name*
-2019 – 2022
-: Short description.
 
 ## Research & work experience
 
-**Research position / internship title** — *Lab or company name*
-2024 – present
-: - Brief bullet describing the main contribution
-  - Another bullet with a concrete result or method used
-  - Tools: `R`, `Python`, `Nextflow`
+::: {.experience-timeline}
 
-**Previous position / internship title** — *Lab or company name*
-2023
-: - Brief bullet describing the main contribution
-  - Tools: `Bioconductor`, `Seurat`, `DESeq2`
+::: {.experience-item}
+::: {.experience-dot}
+:::
+
+::: {.experience-content}
+**Bioinformatics Engineer**  
+*INRAE, Grand Est — Nancy*  
+<span class="experience-date">12/2025 – 01/2027 · 14 months</span>
+
+**PEPR FairCarboN – CANETE Project**
+
+- Development of a tool and bioinformatics pipeline for functional inference from fungal ITS data.
+- Analysis of bacterial and fungal omics data.
+:::
+:::
+
+::: {.experience-item}
+::: {.experience-dot}
+:::
+
+::: {.experience-content}
+**Bioinformatics Engineer**  
+*INRAE — Castanet-Tolosan*  
+<span class="experience-date">09/2025 – 11/2025 · 3 months</span>
+
+- Comparison of long-read and short-read sequencing data.
+- Development of the new website for the FROGS software.
+:::
+:::
+
+::: {.experience-item}
+::: {.experience-dot}
+:::
+
+::: {.experience-content}
+**Bioinformatics Intern**  
+*INRAE — Castanet-Tolosan*  
+<span class="experience-date">01/2025 – 07/2025 · 6 months</span>
+
+- Study of bacterial species transmission from maternal fecal microbiota to offspring microbiota in pigs.
+- Analysis of long-read amplicon sequencing data targeting the 16S–ITS–23S operon.
+:::
+:::
+
+::: {.experience-item}
+::: {.experience-dot}
+:::
+
+::: {.experience-content}
+**Bioinformatics Intern**  
+*CRBE — CNRS, Toulouse*  
+<span class="experience-date">07/2024 – 08/2024 · 6 weeks</span>
+
+- Development of an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.
+:::
+:::
+
+::: {.experience-item}
+::: {.experience-dot}
+:::
+
+::: {.experience-content}
+**Youth Activity Leader**  
+*Centre de Loisirs Le Sequestre — Tarn*  
+<span class="experience-date">Summer 2020 – 2023</span>
+:::
+:::
+
+:::
+
+
+## Education
+
+**MSc in Bioinformatics and Environmental Genomics (BGE)** — *Paul Sabatier University – Toulouse III*  
+2023 – 2025  
+: Master's degree focused on bioinformatics, genomics and environmental biology.
+
+**BSc in Biodiversity and Ecosystem Biology (BBE)** — *Paul Sabatier University – Toulouse III*  
+2020 – 2023  
+: Bachelor's degree in biodiversity, ecology and ecosystem biology.
+
+**Scientific Baccalaureate** — *Lycée Bellevue, Albi*  
+2020
+
+**BAFA – French Certificate of Aptitude for Youth Activity Leaders** — *France*  
+2020
 
 ## Skills
 
 ::: {.skills-grid}
 **Programming**
-: R · Python · Bash · Git
+: R · Python · Bash · Git · HTML
 
 **Bioinformatics**
-: RNA-seq · scRNA-seq · Bioconductor · Nextflow · Snakemake
+: Metabarcoding · RNA-seq · Nextflow · Snakemake
 
 **Data & stats**
-: Statistical modeling · Data visualization (ggplot2, matplotlib) · Reproducible research
+: Data visualization (ggplot2, matplotlib) · Reproducible research · FAIR
 
 **Other**
-: Linux/HPC · Docker · Quarto/R Markdown
+: Linux/HPC · Quarto/R Markdown
 :::
 
-## Awards & funding
-
-- **Year** — Name of award, fellowship, or grant, awarding body.
-
-## Teaching & mentoring
-
-- **Year** — Role (e.g. teaching assistant), course name, institution.
 
 ## Talks & presentations
 
-- **Year** — "Title of the talk", Conference/Event name, location.
+- **2026** — [Poster](https://hal.inrae.fr/hal-05680878v1) — "FiFi: Functional Inference from Fungal ITS - A bioinformatics tool to infer fungal metagenomes from ITS data.", JOBIM, Strasbourg.
+
+- **2026** — [Poster](https://hal.inrae.fr/hal-05142789v1) — "Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution.", JOBIM, Strasbourg.
 
 ## Languages
 
 - French — Native
-- English — Fluent
+- English — B1
+- Italian _ B1
 
 ---
 
