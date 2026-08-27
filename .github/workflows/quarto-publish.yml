@@ -1,4 +1,4 @@
-name: Publish Quarto website
+name: Publish Quarto Website
 
 on:
   push:
