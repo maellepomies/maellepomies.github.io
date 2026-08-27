@@ -14,6 +14,41 @@
     "text": "Selected publications\n\n\nNom, P. (2025). Title of a conference paper. Proceedings of the Example Conference, 1–8. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., Autre, A., & Encore, U. (2024). Title of an earlier publication. Another Journal, 2, 100–115. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., & Coauteur, D. (2026). Title of your first publication. Journal Name, 1(1), 1–10. https://doi.org/10.xxxx/xxxxx"
   },
   {
+    "objectID": "projects/single-cell.html",
+    "href": "projects/single-cell.html",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/single-cell.html#overview",
+    "href": "projects/single-cell.html#overview",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/single-cell.html#methods",
+    "href": "projects/single-cell.html#methods",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Methods",
+    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
+  },
+  {
+    "objectID": "projects/single-cell.html#results",
+    "href": "projects/single-cell.html#results",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
+  },
+  {
+    "objectID": "projects/single-cell.html#links",
+    "href": "projects/single-cell.html#links",
+    "title": "Single-cell RNA-seq analysis",
+    "section": "Links",
+    "text": "Links\n\nCode repository\nReport / notebook"
+  },
+  {
     "objectID": "projects/workflows.html",
     "href": "projects/workflows.html",
     "title": "Reproducible bioinformatics workflows",
@@ -47,55 +82,6 @@
     "title": "Reproducible bioinformatics workflows",
     "section": "Links",
     "text": "Links\n\nCode repository"
-  },
-  {
-    "objectID": "projects/rnaseq.html",
-    "href": "projects/rnaseq.html",
-    "title": "RNA-seq differential expression analysis",
-    "section": "",
-    "text": "Short summary of the project: dataset, biological question, and main outcome."
-  },
-  {
-    "objectID": "projects/rnaseq.html#overview",
-    "href": "projects/rnaseq.html#overview",
-    "title": "RNA-seq differential expression analysis",
-    "section": "",
-    "text": "Short summary of the project: dataset, biological question, and main outcome."
-  },
-  {
-    "objectID": "projects/rnaseq.html#methods",
-    "href": "projects/rnaseq.html#methods",
-    "title": "RNA-seq differential expression analysis",
-    "section": "Methods",
-    "text": "Methods\n\nRead quality control and trimming\nAlignment / pseudo-alignment and quantification\nDifferential expression with DESeq2\nFunctional enrichment analysis\nVisualization with ggplot2"
-  },
-  {
-    "objectID": "projects/rnaseq.html#results",
-    "href": "projects/rnaseq.html#results",
-    "title": "RNA-seq differential expression analysis",
-    "section": "Results",
-    "text": "Results\nDescribe the key results here."
-  },
-  {
-    "objectID": "projects/rnaseq.html#links",
-    "href": "projects/rnaseq.html#links",
-    "title": "RNA-seq differential expression analysis",
-    "section": "Links",
-    "text": "Links\n\nCode repository"
-  },
-  {
-    "objectID": "posts/premier-billet/index.html",
-    "href": "posts/premier-billet/index.html",
-    "title": "Welcome to my blog",
-    "section": "",
-    "text": "This is the first post on my new website, built with Quarto.\nI’ll use this space to write short notes about bioinformatics projects, tools I’m learning, and things I want to document for future reference."
-  },
-  {
-    "objectID": "posts/premier-billet/index.html#why-quarto",
-    "href": "posts/premier-billet/index.html#why-quarto",
-    "title": "Welcome to my blog",
-    "section": "Why Quarto?",
-    "text": "Why Quarto?\n\nNative support for R and Python code chunks\nEasy to keep publications and CV up to date\nBuilt-in blog listing (this page!) with almost no configuration\n\nTo add a new post, create a new folder under posts/ with an index.qmd file inside, following the same structure as this one."
   },
   {
     "objectID": "cv.html",
@@ -154,6 +140,27 @@
     "text": "Languages\n\nFrench — Native\nEnglish — Fluent\n\n\nFull CV also available as PDF."
   },
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nSingle-cell RNA-seq analysis\n\n\nCell population characterization from scRNA-seq data\n\n\n\nR\n\nSeurat\n\nscRNA-seq\n\nBioconductor\n\n\n\nAnalysis and characterization of cell populations using single-cell transcriptomic data.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/premier-billet/index.html",
+    "href": "posts/premier-billet/index.html",
+    "title": "Welcome to my blog",
+    "section": "",
+    "text": "This is the first post on my new website, built with Quarto.\nI’ll use this space to write short notes about bioinformatics projects, tools I’m learning, and things I want to document for future reference."
+  },
+  {
+    "objectID": "posts/premier-billet/index.html#why-quarto",
+    "href": "posts/premier-billet/index.html#why-quarto",
+    "title": "Welcome to my blog",
+    "section": "Why Quarto?",
+    "text": "Why Quarto?\n\nNative support for R and Python code chunks\nEasy to keep publications and CV up to date\nBuilt-in blog listing (this page!) with almost no configuration\n\nTo add a new post, create a new folder under posts/ with an index.qmd file inside, following the same structure as this one."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "About me",
@@ -182,52 +189,45 @@
     "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
   },
   {
+    "objectID": "projects/rnaseq.html",
+    "href": "projects/rnaseq.html",
+    "title": "RNA-seq differential expression analysis",
+    "section": "",
+    "text": "Short summary of the project: dataset, biological question, and main outcome."
+  },
+  {
+    "objectID": "projects/rnaseq.html#overview",
+    "href": "projects/rnaseq.html#overview",
+    "title": "RNA-seq differential expression analysis",
+    "section": "",
+    "text": "Short summary of the project: dataset, biological question, and main outcome."
+  },
+  {
+    "objectID": "projects/rnaseq.html#methods",
+    "href": "projects/rnaseq.html#methods",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Methods",
+    "text": "Methods\n\nRead quality control and trimming\nAlignment / pseudo-alignment and quantification\nDifferential expression with DESeq2\nFunctional enrichment analysis\nVisualization with ggplot2"
+  },
+  {
+    "objectID": "projects/rnaseq.html#results",
+    "href": "projects/rnaseq.html#results",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here."
+  },
+  {
+    "objectID": "projects/rnaseq.html#links",
+    "href": "projects/rnaseq.html#links",
+    "title": "RNA-seq differential expression analysis",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
+  },
+  {
     "objectID": "posts.html",
     "href": "posts.html",
     "title": "Blog",
     "section": "",
     "text": "Welcome to my blog\n\n\n\nmeta\n\nquarto\n\n\n\nFirst post — how this site is built and what to expect here.\n\n\n\n\n\nAug 26, 2026\n\n1 min\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects/single-cell.html",
-    "href": "projects/single-cell.html",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/single-cell.html#overview",
-    "href": "projects/single-cell.html#overview",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/single-cell.html#methods",
-    "href": "projects/single-cell.html#methods",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Methods",
-    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
-  },
-  {
-    "objectID": "projects/single-cell.html#results",
-    "href": "projects/single-cell.html#results",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Results",
-    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
-  },
-  {
-    "objectID": "projects/single-cell.html#links",
-    "href": "projects/single-cell.html#links",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Links",
-    "text": "Links\n\nCode repository\nReport / notebook"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nSingle-cell RNA-seq analysis\n\n\nCell population characterization from scRNA-seq data\n\n\n\nR\n\nSeurat\n\nscRNA-seq\n\nBioconductor\n\n\n\nAnalysis and characterization of cell populations using single-cell transcriptomic data.\n\n\n\n\n\nNo matching items"
   }
 ]

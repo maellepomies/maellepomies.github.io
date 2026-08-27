@@ -1,16 +1,16 @@
 [
   {
-    "listing": "/posts.html",
-    "items": [
-      "/posts/premier-billet/index.html"
-    ]
-  },
-  {
     "listing": "/projects.html",
     "items": [
       "/projects/workflows.html",
       "/projects/rnaseq.html",
       "/projects/single-cell.html"
+    ]
+  },
+  {
+    "listing": "/posts.html",
+    "items": [
+      "/posts/premier-billet/index.html"
     ]
   }
 ]
