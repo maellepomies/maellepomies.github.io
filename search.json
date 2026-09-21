@@ -1,52 +1,52 @@
 [
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "📄 Download French CV as PDF"
+  },
+  {
+    "objectID": "cv.html#research-work-experience",
+    "href": "cv.html#research-work-experience",
+    "title": "CV",
+    "section": "Research & work experience",
+    "text": "Research & work experience\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE, Grand Est — Nancy\n12/2025 – 01/2027 · 14 months\nPEPR FairCarboN – CANETE Project\n\nDeveloped a Python tool and a functional inference pipeline based on fungal ITS data.\nBuilt a database from genomes and functional annotations obtained from JGI/MycoCosm.\nDeveloped Python scripts to automate data downloading and retrieval via APIs.\nDeveloped an R Shiny package dedicated to the exploration and visualization of functional annotations across samples.\nAnalyzed bacterial and fungal Omics data, including metabarcoding, transcriptomics, and differential analyses.\nDeveloped and deployed tools on a high-performance computing cluster, with workflow management using Slurm.\n\n\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE — Castanet-Tolosan\n09/2025 – 11/2025 · 3 months\n\nCompared the performance and results obtained from PacBio long-read and Illumina short-read data using simulated bacterial communities (mock communities) and real biological samples.\nContributed to the design and development of the new website for the FROGS software.\nDeveloped and integrated web components and contributed to setting up the website’s technical environment.\nWorked on a high-performance computing cluster in a virtualized Linux environment.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nINRAE — Castanet-Tolosan\n01/2025 – 07/2025 · 6 months\n\nInvestigated the transmission of bacterial species from the maternal fecal microbiota to offspring microbiota in pigs using long-read 16S-ITS-23S amplicon sequencing data.\nImplemented an innovative pseudo-strain tracking approach to characterize bacterial transmission across generations.\nProcessed and analyzed high-throughput sequencing (NGS) data using bioinformatics pipelines.\nUsed FROGS for amplicon data processing and analysis.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nCRBE — CNRS, Toulouse\n07/2024 – 08/2024 · 6 weeks\n\nDeveloped an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.\nDesigned interactive interfaces for exploring and visualizing results.\nUsed Plotly to generate interactive visualizations.\n\n\n\n\n\n\n\n\nYouth Activity Leader\nCentre de Loisirs Le Sequestre — Tarn\nSummer 2020 – 2023\n\nSupervised and led groups of children during group activities.\nAdapted communication to different audiences and situations.\nWorked as part of a team and managed activities in a dynamic environment."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nMSc in Bioinformatics and Environmental Genomics (BGE) — Paul Sabatier University – Toulouse III\n2023 – 2025\n- Biological Data Analysis: genomic and post-genomic data, transcriptomics, metagenomics, phylogenomics, multivariate data analysis, and data mining. - Programming and Bioinformatics: Python, R, SQL, algorithms and computational complexity, bioanalysis, graph and biological network analysis. - Statistical Analysis and Modeling: biostatistics, linear models, ecological modeling, and data analysis. - Genomics and High-Throughput Data: genomics, post-genomic data processing, and bioinformatics workflows using Nextflow. - Artificial Intelligence: machine learning applied to biological data. - Research Project: Bioinformatics analysis of ancient DNA viruses.\nBSc in Biodiversity and Ecosystem Biology (BBE) — Paul Sabatier University – Toulouse III\n2020 – 2023\nBachelor’s degree in biodiversity, ecology and ecosystem biology.\nScientific Baccalaureate — Lycée Bellevue, Albi\n2020\nBAFA – French Certificate of Aptitude for Youth Activity Leaders — France\n2020"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\n\n\nProgramming\n\nR/R Shiny · Python · Bash · Git · HTML\n\nBioinformatics\n\nMetabarcoding · RNA-seq · Nextflow · Snakemake\n\nData & stats\n\nData visualization (ggplot2, matplotlib) · Reproducible research · FAIR\n\nOther\n\nLinux/HPC · Quarto/R Markdown"
+  },
+  {
+    "objectID": "cv.html#talks-presentations",
+    "href": "cv.html#talks-presentations",
+    "title": "CV",
+    "section": "Talks & presentations",
+    "text": "Talks & presentations\n\n2026 — Poster — “FiFi: Functional Inference from Fungal ITS - A bioinformatics tool to infer fungal metagenomes from ITS data.”, JOBIM, Strasbourg.\n2026 — Poster — “Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution.”, JOBIM, Strasbourg."
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "CV",
+    "section": "Languages",
+    "text": "Languages\n\nFrench — Native\nEnglish — B2\nItalian _ B2\n\n\nFull CV also available as 📄French CV as PDF."
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "All publications below are pulled automatically from publications.bib, formatted in APA style.\nTo add a new publication: open publications.bib, add a new BibTeX entry (get it from your journal, Google Scholar “Cite → BibTeX”, or Zotero), and re-render the site — no need to touch this page."
-  },
-  {
-    "objectID": "publications.html#selected-publications",
-    "href": "publications.html#selected-publications",
-    "title": "Publications",
-    "section": "Selected publications",
-    "text": "Selected publications\n\n\nNom, P. (2025). Title of a conference paper. Proceedings of the Example Conference, 1–8. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., Autre, A., & Encore, U. (2024). Title of an earlier publication. Another Journal, 2, 100–115. https://doi.org/10.xxxx/xxxxx\n\n\nNom, P., & Coauteur, D. (2026). Title of your first publication. Journal Name, 1(1), 1–10. https://doi.org/10.xxxx/xxxxx"
-  },
-  {
-    "objectID": "projects/single-cell.html",
-    "href": "projects/single-cell.html",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/single-cell.html#overview",
-    "href": "projects/single-cell.html#overview",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/single-cell.html#methods",
-    "href": "projects/single-cell.html#methods",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Methods",
-    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
-  },
-  {
-    "objectID": "projects/single-cell.html#results",
-    "href": "projects/single-cell.html#results",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Results",
-    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
-  },
-  {
-    "objectID": "projects/single-cell.html#links",
-    "href": "projects/single-cell.html#links",
-    "title": "Single-cell RNA-seq analysis",
-    "section": "Links",
-    "text": "Links\n\nCode repository\nReport / notebook"
+    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
   },
   {
     "objectID": "projects/workflows.html",
@@ -84,69 +84,6 @@
     "text": "Links\n\nCode repository"
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
-    "section": "",
-    "text": "📄 Download French CV as PDF"
-  },
-  {
-    "objectID": "cv.html#research-work-experience",
-    "href": "cv.html#research-work-experience",
-    "title": "CV",
-    "section": "Research & work experience",
-    "text": "Research & work experience\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE, Grand Est — Nancy\n12/2025 – 01/2027 · 14 months\nPEPR FairCarboN – CANETE Project\n\nDevelopment of a tool and bioinformatics pipeline for functional inference from fungal ITS data.\nAnalysis of bacterial and fungal omics data.\n\n\n\n\n\n\n\n\nBioinformatics Engineer\nINRAE — Castanet-Tolosan\n09/2025 – 11/2025 · 3 months\n\nComparison of long-read and short-read sequencing data.\nDevelopment of the new website for the FROGS software.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nINRAE — Castanet-Tolosan\n01/2025 – 07/2025 · 6 months\n\nStudy of bacterial species transmission from maternal fecal microbiota to offspring microbiota in pigs.\nAnalysis of long-read amplicon sequencing data targeting the 16S–ITS–23S operon.\n\n\n\n\n\n\n\n\nBioinformatics Intern\nCRBE — CNRS, Toulouse\n07/2024 – 08/2024 · 6 weeks\n\nDevelopment of an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.\n\n\n\n\n\n\n\n\nYouth Activity Leader\nCentre de Loisirs Le Sequestre — Tarn\nSummer 2020 – 2023"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "CV",
-    "section": "Education",
-    "text": "Education\nMSc in Bioinformatics and Environmental Genomics (BGE) — Paul Sabatier University – Toulouse III\n2023 – 2025\n: Master’s degree focused on bioinformatics, genomics and environmental biology.\nBSc in Biodiversity and Ecosystem Biology (BBE) — Paul Sabatier University – Toulouse III\n2020 – 2023\n: Bachelor’s degree in biodiversity, ecology and ecosystem biology.\nScientific Baccalaureate — Lycée Bellevue, Albi\n2020\nBAFA – French Certificate of Aptitude for Youth Activity Leaders — France\n2020"
-  },
-  {
-    "objectID": "cv.html#skills",
-    "href": "cv.html#skills",
-    "title": "CV",
-    "section": "Skills",
-    "text": "Skills\n\n\nProgramming\n\nR · Python · Bash · Git · HTML\n\nBioinformatics\n\nMetabarcoding · RNA-seq · Nextflow · Snakemake\n\nData & stats\n\nData visualization (ggplot2, matplotlib) · Reproducible research · FAIR\n\nOther\n\nLinux/HPC · Quarto/R Markdown"
-  },
-  {
-    "objectID": "cv.html#talks-presentations",
-    "href": "cv.html#talks-presentations",
-    "title": "CV",
-    "section": "Talks & presentations",
-    "text": "Talks & presentations\n\n2026 — Poster — “FiFi: Functional Inference from Fungal ITS - A bioinformatics tool to infer fungal metagenomes from ITS data.”, JOBIM, Strasbourg.\n2026 — Poster — “Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution.”, JOBIM, Strasbourg."
-  },
-  {
-    "objectID": "cv.html#languages",
-    "href": "cv.html#languages",
-    "title": "CV",
-    "section": "Languages",
-    "text": "Languages\n\nFrench — Native\nEnglish — B1\nItalian _ B1\n\n\nFull CV also available as PDF."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nSingle-cell RNA-seq analysis\n\n\nCell population characterization from scRNA-seq data\n\n\n\nR\n\nSeurat\n\nscRNA-seq\n\nBioconductor\n\n\n\nAnalysis and characterization of cell populations using single-cell transcriptomic data.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/premier-billet/index.html",
-    "href": "posts/premier-billet/index.html",
-    "title": "Welcome to my blog",
-    "section": "",
-    "text": "This is the first post on my new website, built with Quarto.\nI’ll use this space to write short notes about bioinformatics projects, tools I’m learning, and things I want to document for future reference."
-  },
-  {
-    "objectID": "posts/premier-billet/index.html#why-quarto",
-    "href": "posts/premier-billet/index.html#why-quarto",
-    "title": "Welcome to my blog",
-    "section": "Why Quarto?",
-    "text": "Why Quarto?\n\nNative support for R and Python code chunks\nEasy to keep publications and CV up to date\nBuilt-in blog listing (this page!) with almost no configuration\n\nTo add a new post, create a new folder under posts/ with an index.qmd file inside, following the same structure as this one."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "About me",
@@ -173,6 +110,41 @@
     "title": "About me",
     "section": "Contact",
     "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
+  },
+  {
+    "objectID": "projects/fifi.html",
+    "href": "projects/fifi.html",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/fifi.html#overview",
+    "href": "projects/fifi.html#overview",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/fifi.html#methods",
+    "href": "projects/fifi.html#methods",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Methods",
+    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
+  },
+  {
+    "objectID": "projects/fifi.html#results",
+    "href": "projects/fifi.html#results",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
+  },
+  {
+    "objectID": "projects/fifi.html#links",
+    "href": "projects/fifi.html#links",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
   },
   {
     "objectID": "projects/rnaseq.html",
@@ -210,10 +182,10 @@
     "text": "Links\n\nCode repository"
   },
   {
-    "objectID": "posts.html",
-    "href": "posts.html",
-    "title": "Blog",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Welcome to my blog\n\n\n\nmeta\n\nquarto\n\n\n\nFirst post — how this site is built and what to expect here.\n\n\n\n\n\nAug 26, 2026\n\n1 min\n\n\n\n\nNo matching items"
+    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
   }
 ]
