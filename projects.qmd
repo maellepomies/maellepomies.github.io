@@ -7,7 +7,7 @@ format:
   html:
     include-in-header:
       - text: |
-          <script src="assets/projects.js"></script>
+          <script src="assets/projects-modal.js"></script>
 
 listing:
   contents: projects

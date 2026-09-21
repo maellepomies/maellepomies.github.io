@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9401a76ce23b94971ff78749b8a9d3a7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d47a4d2559109dc1eba62c670eb1e29c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -103,10 +106,10 @@ ul.task-list li input[type="checkbox"] {
   })
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
-<script src="assets/projects.js"></script>
+<script src="assets/projects-modal.js"></script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -179,7 +182,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="QmlvY29uZHVjdG9y">Bioconductor <span class="quarto-category-count">(2)</span></div><div class="category" data-category="REVTZXEy">DESeq2 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2dwbG90Mg==">ggplot2 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R2l0">Git <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGludXg=">Linux <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TmV4dGZsb3c=">Nextflow <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c2NSTkEtc2Vx">scRNA-seq <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2V1cmF0">Seurat <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="YjJT">b2S <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QmlvY29uZHVjdG9y">Bioconductor <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ymxhc3Q=">blast <span class="quarto-category-count">(1)</span></div><div class="category" data-category="REVTZXEy">DESeq2 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2dwbG90Mg==">ggplot2 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R2l0">Git <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SVRT">ITS <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGludXg=">Linux <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TmV4dGZsb3c=">Nextflow <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content">
 
@@ -208,7 +211,7 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="UHl0aG9uJTJDUiUyQ0xpbnV4JTJDR2l0JTJDTmV4dGZsb3c=" data-listing-date-sort="1772665200000" data-listing-file-modified-sort="1787834805982" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
+<div class="g-col-1" data-index="0" data-categories="UHl0aG9uJTJDUiUyQ0xpbnV4JTJDR2l0JTJDTmV4dGZsb3c=" data-listing-date-sort="1772665200000" data-listing-file-modified-sort="1789993927145" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
 <a href="./projects/workflows.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -240,7 +243,7 @@ Automated pipelines for sequencing data
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UiUyQ0RFU2VxMiUyQ0Jpb2NvbmR1Y3RvciUyQ2dncGxvdDI=" data-listing-date-sort="1770678000000" data-listing-file-modified-sort="1787839649641" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="1" data-categories="UiUyQ0RFU2VxMiUyQ0Jpb2NvbmR1Y3RvciUyQ2dncGxvdDI=" data-listing-date-sort="1770678000000" data-listing-file-modified-sort="1789993927142" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="./projects/rnaseq.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -270,32 +273,32 @@ End-to-end bulk RNA-seq pipeline
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="UiUyQ1NldXJhdCUyQ3NjUk5BLXNlcSUyQ0Jpb2NvbmR1Y3Rvcg==" data-listing-date-sort="1768431600000" data-listing-file-modified-sort="1787834805982" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
-<a href="./projects/single-cell.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="2" data-categories="UHl0aG9uJTJDYjJTJTJDYmxhc3QlMkNJVFM=" data-listing-date-sort="1768431600000" data-listing-file-modified-sort="1790000754594" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
+<a href="./projects/fifi.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./assets/project-placeholder.png" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./assets/logo_FiFi.png" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Single-cell RNA-seq analysis
+FiFi : Functional Inference from Fungal ITS
 </h5>
 <div class="card-subtitle listing-subtitle">
-Cell population characterization from scRNA-seq data
+A bioinformatics tool to infer fungal metagenomes from ITS data
 </div>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('U2V1cmF0'); return false;">Seurat</div>
+<div class="listing-category" onclick="window.quartoListingCategory('YjJT'); return false;">b2S</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('c2NSTkEtc2Vx'); return false;">scRNA-seq</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Ymxhc3Q='); return false;">blast</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('QmlvY29uZHVjdG9y'); return false;">Bioconductor</div>
+<div class="listing-category" onclick="window.quartoListingCategory('SVRT'); return false;">ITS</div>
 
 </div>
 <div class="card-text listing-description delink">
-<p>Analysis and characterization of cell populations using single-cell transcriptomic data.</p>
+<p>Summarise the settings and options available in FiFi</p>
 </div>
 </div>
 </div></a>

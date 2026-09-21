@@ -1,10 +1,10 @@
 ---
-title: "Single-cell RNA-seq analysis"
-subtitle: "Cell population characterization from scRNA-seq data"
-description: "Analysis and characterization of cell populations using single-cell transcriptomic data."
+title: "FiFi : Functional Inference from Fungal ITS"
+subtitle: "A bioinformatics tool to infer fungal metagenomes from ITS data"
+description: "Summarise the settings and options available in FiFi"
 date: 2026-01-15
-categories: [R, Seurat, scRNA-seq, Bioconductor]
-image: ../assets/project-placeholder.png
+categories: [Python, b2S, blast, ITS]
+image: ../assets/logo_FiFi.png
 ---
 
 ## Overview
@@ -24,5 +24,5 @@ Describe the key results here — figures, plots, or a link to a report/notebook
 
 ## Links
 
-- [Code repository](https://github.com/maellepomies)
-- [Report / notebook](#)
+- [Code repository](https://forge.inrae.fr/maelle.pomies/FiFi)
+

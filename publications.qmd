@@ -1,14 +1,20 @@
 ---
 title: "Publications"
+bibliography: publications.bib
+csl: date-desc.csl
 nocite: |
   @*
 ---
-
-All publications below are pulled automatically from [`publications.bib`](publications.bib), formatted in APA style.
-
-To add a new publication: open `publications.bib`, add a new BibTeX entry (get it from your journal, Google Scholar "Cite → BibTeX", or Zotero), and re-render the site — no need to touch this page.
-
-## Selected publications
+```{=html}
+<style>
+.csl-entry {
+  margin-bottom: 1.4em;
+  padding-left: 2em;
+  text-indent: -2em;   /* retrait suspendu, comme dans une bibliographie d'article */
+  line-height: 1.5;
+}
+</style>
+```
 
 ::: {#refs}
 :::

@@ -30,6 +30,11 @@ format:
     theme:
       - cosmo
       - styles.scss
+    grid:
+      sidebar-width: 220px
+      body-width: 650px
+      margin-width: 180px
+      gutter-width: 1.2rem
       
     include-after-body: _sideprofile.html
     

@@ -23,8 +23,13 @@ toc-location: right
 
 **PEPR FairCarboN – CANETE Project**
 
-- Development of a tool and bioinformatics pipeline for functional inference from fungal ITS data.
-- Analysis of bacterial and fungal omics data.
+- Developed a Python tool and a functional inference pipeline based on fungal ITS data.
+- Built a database from genomes and functional annotations obtained from JGI/MycoCosm.
+- Developed Python scripts to automate data downloading and retrieval via APIs.
+- Developed an R Shiny package dedicated to the exploration and visualization of functional annotations across samples.
+- Analyzed bacterial and fungal Omics data, including metabarcoding, transcriptomics, and differential analyses.
+- Developed and deployed tools on a high-performance computing cluster, with workflow management using Slurm.
+
 :::
 :::
 
@@ -37,8 +42,10 @@ toc-location: right
 *INRAE — Castanet-Tolosan*  
 <span class="experience-date">09/2025 – 11/2025 · 3 months</span>
 
-- Comparison of long-read and short-read sequencing data.
-- Development of the new website for the FROGS software.
+- Compared the performance and results obtained from PacBio long-read and Illumina short-read data using simulated bacterial communities (mock communities) and real biological samples.
+- Contributed to the design and development of the new website for the FROGS software.
+- Developed and integrated web components and contributed to setting up the website's technical environment.
+- Worked on a high-performance computing cluster in a virtualized Linux environment.
 :::
 :::
 
@@ -51,8 +58,11 @@ toc-location: right
 *INRAE — Castanet-Tolosan*  
 <span class="experience-date">01/2025 – 07/2025 · 6 months</span>
 
-- Study of bacterial species transmission from maternal fecal microbiota to offspring microbiota in pigs.
-- Analysis of long-read amplicon sequencing data targeting the 16S–ITS–23S operon.
+- Investigated the transmission of bacterial species from the maternal fecal microbiota to offspring microbiota in pigs using long-read 16S-ITS-23S amplicon sequencing data.
+- Implemented an innovative pseudo-strain tracking approach to characterize bacterial transmission across generations.
+- Processed and analyzed high-throughput sequencing (NGS) data using bioinformatics pipelines.
+- Used FROGS for amplicon data processing and analysis.
+
 :::
 :::
 
@@ -65,7 +75,10 @@ toc-location: right
 *CRBE — CNRS, Toulouse*  
 <span class="experience-date">07/2024 – 08/2024 · 6 weeks</span>
 
-- Development of an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.
+- Developed an R Shiny application to assess the taxonomic coverage of reference DNA sequence databases used in metabarcoding experiments.
+- Designed interactive interfaces for exploring and visualizing results.
+- Used Plotly to generate interactive visualizations.
+
 :::
 :::
 
@@ -77,6 +90,11 @@ toc-location: right
 **Youth Activity Leader**  
 *Centre de Loisirs Le Sequestre — Tarn*  
 <span class="experience-date">Summer 2020 – 2023</span>
+
+- Supervised and led groups of children during group activities.
+- Adapted communication to different audiences and situations.
+- Worked as part of a team and managed activities in a dynamic environment.
+
 :::
 :::
 
@@ -87,11 +105,18 @@ toc-location: right
 
 **MSc in Bioinformatics and Environmental Genomics (BGE)** — *Paul Sabatier University – Toulouse III*  
 2023 – 2025  
-: Master's degree focused on bioinformatics, genomics and environmental biology.
+- Biological Data Analysis: genomic and post-genomic data, transcriptomics, metagenomics, phylogenomics, multivariate data analysis, and data mining.
+- Programming and Bioinformatics: Python, R, SQL, algorithms and computational complexity, bioanalysis, graph and biological network analysis.
+- Statistical Analysis and Modeling: biostatistics, linear models, ecological modeling, and data analysis.
+- Genomics and High-Throughput Data: genomics, post-genomic data processing, and bioinformatics workflows using Nextflow.
+- Artificial Intelligence: machine learning applied to biological data.
+- Research Project: Bioinformatics analysis of ancient DNA viruses.
+
+
 
 **BSc in Biodiversity and Ecosystem Biology (BBE)** — *Paul Sabatier University – Toulouse III*  
 2020 – 2023  
-: Bachelor's degree in biodiversity, ecology and ecosystem biology.
+Bachelor's degree in biodiversity, ecology and ecosystem biology.
 
 **Scientific Baccalaureate** — *Lycée Bellevue, Albi*  
 2020
@@ -103,7 +128,7 @@ toc-location: right
 
 ::: {.skills-grid}
 **Programming**
-: R · Python · Bash · Git · HTML
+: R/R Shiny · Python · Bash · Git · HTML
 
 **Bioinformatics**
 : Metabarcoding · RNA-seq · Nextflow · Snakemake
@@ -125,9 +150,9 @@ toc-location: right
 ## Languages
 
 - French — Native
-- English — B1
-- Italian _ B1
+- English — B2
+- Italian _ B2
 
 ---
 
-*Full CV also available as [PDF](cv.pdf).*
+*Full CV also available as [📄French CV as PDF](CV_Maelle_Pomies.pdf){.btn-download}.*

@@ -10,6 +10,14 @@ $font-family-sans-serif:
   Arial,
   sans-serif;
 
+$grid-breakpoints: (
+  xs: 0,
+  sm: 480px,
+  md: 640px,
+  lg: 650px,
+  xl: 1200px,
+  xxl: 1400px
+);
 
 /*-- scss:rules --*/
 
@@ -76,7 +84,7 @@ body {
    NAVBAR — MOBILE
    ========================================== */
 
-@media (max-width: 1199px) {
+@media (max-width: 899px) {
 
   .navbar {
     margin-left: 0;
@@ -526,7 +534,7 @@ pre {
    MEDIUM SCREENS
    ========================================== */
 
-@media (max-width: 1199px) {
+@media (max-width: 899px) {
 
   /*
      On medium screens the fixed sidebar
@@ -592,7 +600,7 @@ pre {
    MOBILE
    ========================================== */
 
-@media (max-width: 991px) {
+@media (max-width: 899px) {
 
   .navbar {
 
@@ -922,7 +930,7 @@ pre {
    EXPERIENCE TIMELINE — MOBILE
    ========================================== */
 
-@media (max-width: 991px) {
+@media (max-width: 899px) {
 
   .experience-timeline {
     padding-left: 28px;
@@ -1062,6 +1070,8 @@ pre {
 
 
 .quarto-listing-category-title {
+
+  display: none;
 
   font-family:
     Georgia,
@@ -1300,12 +1310,64 @@ body.modal-open {
 
 }
 
+/* ==========================================
+   COMPACT — laptops / petites fenêtres
+   ========================================== */
+
+@media (min-width: 900px) and (max-width: 1199px) {
+
+  .navbar {
+    margin-left: 230px;
+  }
+
+  #sideprofile {
+    width: 230px;
+    padding: 35px 15px;
+  }
+
+  .academic-photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .academic-sidebar h1 {
+    font-size: 23px;
+  }
+
+  .academic-links {
+    padding-left: 10px;
+  }
+
+  #quarto-content {
+    padding-left: 255px;
+    padding-right: 215px;
+  }
+
+  main.content {
+    max-width: 100%;
+  }
+
+  #TOC {
+    right: 15px;
+    width: 185px;
+    font-size: 12.5px;
+  }
+
+  .quarto-listing {
+    padding-right: 0;
+  }
+
+  .quarto-listing-category {
+    right: 15px;
+    width: 170px;
+  }
+}
 
 /* ==========================================
    MOBILE
    ========================================== */
 
-@media (max-width: 1000px) {
+@media (max-width: 899px) {
 
   .quarto-listing {
 
