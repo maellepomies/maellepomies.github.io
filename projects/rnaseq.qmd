@@ -1,28 +1,100 @@
 ---
-title: "RNA-seq differential expression analysis"
-subtitle: "End-to-end bulk RNA-seq pipeline"
-description: "End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment."
-date: 2026-02-10
-categories: [R, DESeq2, Bioconductor, ggplot2]
-image: ../assets/project-placeholder.png
+title: "Reproduction of BCR repertoire analysis in COVID-19"
+subtitle: "Galson et al. (2020) — computational workflow"
+description: "Description of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires."
+date: 2026-12-01
+categories: [R, BCR-seq, Immcantation, IgBLAST, SHazaM, Alakazam]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    code-fold: true
 ---
 
 ## Overview
 
-Short summary of the project: dataset, biological question, and main outcome.
+This project aims to reproduce the B-cell receptor (BCR) repertoire analysis reported by Galson et al. (2020), *Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures*.
 
-## Methods
+The study analysed immunoglobulin heavy-chain repertoires from 31 hospitalised patients with acute COVID-19. The authors reported altered IGHV usage, clonal expansion and convergent clonotypes shared between patients.
 
-- Read quality control and trimming
-- Alignment / pseudo-alignment and quantification
-- Differential expression with `DESeq2`
-- Functional enrichment analysis
-- Visualization with `ggplot2`
+**This is BCR repertoire sequencing (AIRR-seq), not conventional bulk RNA-seq.** Differential expression with DESeq2 is not the appropriate analysis.
 
-## Results
+## Dataset
 
-Describe the key results here.
+- Article: [PubMed PMID 33384691](https://pubmed.ncbi.nlm.nih.gov/33384691/)
+- DOI: [10.3389/fimmu.2020.605170](https://doi.org/10.3389/fimmu.2020.605170)
+- Raw sequencing reads: [NCBI BioProject PRJNA638224](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA638224)
+- Processed and annotated sequences: [Zenodo record 3899008](https://zenodo.org/records/3899008)
+
+The Zenodo record provides a processed sequence table and sample metadata. It documents the sequence-processing framework and the fields supplied in the table. The processed data are the recommended starting point for reproducing the downstream repertoire analyses. Raw-read processing can be run separately when the required primer/barcode configuration is available.
+
+## Biological question
+
+Which features of the BCR heavy-chain repertoire are associated with acute COVID-19, and are similar clonotypes observed across different patients?
+
+## Published methodology
+
+### Sample preparation and sequencing
+
+The study used PBMCs from peripheral blood. Total RNA was extracted, cDNA was generated with IgA- and IgG-specific primers containing unique molecular identifiers (UMIs), and IGH amplicons were sequenced on an Illumina MiSeq using paired-end 2 × 300 bp reads.
+
+### Sequence processing
+
+The authors report using Immcantation (Docker image v3.0.0). Paired reads were joined with a minimum overlap of 20 nt and maximum error of 0.2. Reads with mean Phred quality below 20 were removed. Primer regions, UMIs and sample barcodes were identified and trimmed. Reads were grouped using sample barcode, UMI and constant-region primer; USEARCH subdivided groups at 80% nucleotide identity. Consensus sequences were generated and duplicate reads were collapsed.
+
+### Annotation and mutation analysis
+
+IgBLAST was used to assign V, D and J genes and identify CDR and framework regions. Isotype was assigned by comparison with germline constant-region sequences. Unproductive sequences were removed. SHazaM was used to determine mutation counts.
+
+### Clonotyping and convergence
+
+The study clustered sequences from COVID-19 patients and comparator cohorts. Clonotype membership required:
+- identical V-gene assignment;
+- identical J-gene assignment;
+- identical CDRH3 length;
+- no more than one amino-acid mismatch per ten CDRH3 amino acids.
+
+Cluster centres were defined as the most common sequence in each cluster. Lineages were reconstructed with the Alakazam R package.
+
+### Public comparator datasets
+
+The published analysis also included healthy controls, influenza-vaccinated participants, metastatic breast cancer samples and an external COVID-19 cohort. A full reproduction of the paper's cross-cohort analyses requires obtaining and harmonising those additional datasets, not only PRJNA638224.
+
+## Reproducibility strategy
+
+The companion GitHub repository is organised in two stages:
+
+1. **Processed-data reproduction:** download the author-provided annotated sequences and metadata, then reproduce per-sample repertoire summaries, gene usage, CDRH3 distributions and cross-sample recurrence.
+2. **Raw-read processing (optional):** process the SRA FASTQ files with the Immcantation/pRESTO workflow using the published thresholds. This stage requires the correct primer sequences, barcode layout and sample configuration. These must be taken from the article's supplementary methods or sequencing metadata; they must not be guessed.
+
+The repository README documents the commands and software environment. The processed-data stage is the reproducible starting point; the raw-read stage is not claimed to be bit-for-bit identical until all library-specific primer and barcode information has been verified.
+
+## Results to reproduce
+
+The analysis should generate:
+- sample-level sequence and clonotype counts;
+- IGHV, IGHD and IGHJ usage summaries;
+- CDRH3 length distributions;
+- mutation summaries, when the required mutation annotations are available;
+- recurrent/convergent clonotype tables across patients;
+- figures and intermediate tables saved under `results/`.
+
+The paper reports 1,254 convergent clonotypes shared by at least four COVID-19 patients and not detected in the healthy-control or influenza-vaccination cohorts. This specific number can only be checked after reproducing the same cohort inclusion criteria and comparator-dataset processing.
+
+## Important limitations
+
+- The COVID-19 BioProject alone does not contain all comparator cohorts used in the paper.
+- Recurrent CDRH3 sequences should not automatically be interpreted as identical biological clones.
+- The raw-read workflow depends on primer and barcode details. The processed Zenodo table avoids having to reconstruct those laboratory-specific steps.
+- Exact reproduction of every figure requires the original cohort filters, external datasets and figure-specific statistical tests described in the article and supplement.
+
+## References
+
+Galson JD et al. (2020). *Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures*. Frontiers in Immunology, 11:605170. [https://doi.org/10.3389/fimmu.2020.605170](https://doi.org/10.3389/fimmu.2020.605170).
 
 ## Links
 
-- [Code repository](https://github.com/maellepomies)
+- [Git/Companion reproduction repository](https://github.com/maellepomies/RNAseq_Bcell_receptor_covid)
+- [Immcantation documentation](https://immcantation.readthedocs.io/)
+- [Zenodo dataset](https://zenodo.org/records/3899008)
+- [NCBI BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA638224)
