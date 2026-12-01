@@ -2,8 +2,8 @@
   {
     "listing": "/projects.html",
     "items": [
-      "/projects/workflows.html",
       "/projects/rnaseq.html",
+      "/projects/workflows.html",
       "/projects/fifi.html"
     ]
   }

@@ -42,13 +42,6 @@
     "text": "Languages\n\nFrench — Native\nEnglish — B2\nItalian _ B2\n\n\nFull CV also available as 📄French CV as PDF."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
-  },
-  {
     "objectID": "projects/workflows.html",
     "href": "projects/workflows.html",
     "title": "Reproducible bioinformatics workflows",
@@ -82,6 +75,20 @@
     "title": "Reproducible bioinformatics workflows",
     "section": "Links",
     "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Reproduction of BCR repertoire analysis in COVID-19\n\n\nGalson et al. (2020) — computational workflow\n\n\n\nR\n\nBCR-seq\n\nImmcantation\n\nIgBLAST\n\nSHazaM\n\nAlakazam\n\n\n\nDescription of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
   },
   {
     "objectID": "index.html",
@@ -149,43 +156,71 @@
   {
     "objectID": "projects/rnaseq.html",
     "href": "projects/rnaseq.html",
-    "title": "RNA-seq differential expression analysis",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
     "section": "",
-    "text": "Short summary of the project: dataset, biological question, and main outcome."
+    "text": "This project aims to reproduce the B-cell receptor (BCR) repertoire analysis reported by Galson et al. (2020), Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures.\nThe study analysed immunoglobulin heavy-chain repertoires from 31 hospitalised patients with acute COVID-19. The authors reported altered IGHV usage, clonal expansion and convergent clonotypes shared between patients.\nThis is BCR repertoire sequencing (AIRR-seq), not conventional bulk RNA-seq. Differential expression with DESeq2 is not the appropriate analysis."
   },
   {
     "objectID": "projects/rnaseq.html#overview",
     "href": "projects/rnaseq.html#overview",
-    "title": "RNA-seq differential expression analysis",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
     "section": "",
-    "text": "Short summary of the project: dataset, biological question, and main outcome."
+    "text": "This project aims to reproduce the B-cell receptor (BCR) repertoire analysis reported by Galson et al. (2020), Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures.\nThe study analysed immunoglobulin heavy-chain repertoires from 31 hospitalised patients with acute COVID-19. The authors reported altered IGHV usage, clonal expansion and convergent clonotypes shared between patients.\nThis is BCR repertoire sequencing (AIRR-seq), not conventional bulk RNA-seq. Differential expression with DESeq2 is not the appropriate analysis."
   },
   {
-    "objectID": "projects/rnaseq.html#methods",
-    "href": "projects/rnaseq.html#methods",
-    "title": "RNA-seq differential expression analysis",
-    "section": "Methods",
-    "text": "Methods\n\nRead quality control and trimming\nAlignment / pseudo-alignment and quantification\nDifferential expression with DESeq2\nFunctional enrichment analysis\nVisualization with ggplot2"
+    "objectID": "projects/rnaseq.html#dataset",
+    "href": "projects/rnaseq.html#dataset",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Dataset",
+    "text": "Dataset\n\nArticle: PubMed PMID 33384691\nDOI: 10.3389/fimmu.2020.605170\nRaw sequencing reads: NCBI BioProject PRJNA638224\nProcessed and annotated sequences: Zenodo record 3899008\n\nThe Zenodo record provides a processed sequence table and sample metadata. It documents the sequence-processing framework and the fields supplied in the table. The processed data are the recommended starting point for reproducing the downstream repertoire analyses. Raw-read processing can be run separately when the required primer/barcode configuration is available."
   },
   {
-    "objectID": "projects/rnaseq.html#results",
-    "href": "projects/rnaseq.html#results",
-    "title": "RNA-seq differential expression analysis",
-    "section": "Results",
-    "text": "Results\nDescribe the key results here."
+    "objectID": "projects/rnaseq.html#biological-question",
+    "href": "projects/rnaseq.html#biological-question",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Biological question",
+    "text": "Biological question\nWhich features of the BCR heavy-chain repertoire are associated with acute COVID-19, and are similar clonotypes observed across different patients?"
+  },
+  {
+    "objectID": "projects/rnaseq.html#published-methodology",
+    "href": "projects/rnaseq.html#published-methodology",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Published methodology",
+    "text": "Published methodology\n\nSample preparation and sequencing\nThe study used PBMCs from peripheral blood. Total RNA was extracted, cDNA was generated with IgA- and IgG-specific primers containing unique molecular identifiers (UMIs), and IGH amplicons were sequenced on an Illumina MiSeq using paired-end 2 × 300 bp reads.\n\n\nSequence processing\nThe authors report using Immcantation (Docker image v3.0.0). Paired reads were joined with a minimum overlap of 20 nt and maximum error of 0.2. Reads with mean Phred quality below 20 were removed. Primer regions, UMIs and sample barcodes were identified and trimmed. Reads were grouped using sample barcode, UMI and constant-region primer; USEARCH subdivided groups at 80% nucleotide identity. Consensus sequences were generated and duplicate reads were collapsed.\n\n\nAnnotation and mutation analysis\nIgBLAST was used to assign V, D and J genes and identify CDR and framework regions. Isotype was assigned by comparison with germline constant-region sequences. Unproductive sequences were removed. SHazaM was used to determine mutation counts.\n\n\nClonotyping and convergence\nThe study clustered sequences from COVID-19 patients and comparator cohorts. Clonotype membership required: - identical V-gene assignment; - identical J-gene assignment; - identical CDRH3 length; - no more than one amino-acid mismatch per ten CDRH3 amino acids.\nCluster centres were defined as the most common sequence in each cluster. Lineages were reconstructed with the Alakazam R package.\n\n\nPublic comparator datasets\nThe published analysis also included healthy controls, influenza-vaccinated participants, metastatic breast cancer samples and an external COVID-19 cohort. A full reproduction of the paper’s cross-cohort analyses requires obtaining and harmonising those additional datasets, not only PRJNA638224."
+  },
+  {
+    "objectID": "projects/rnaseq.html#reproducibility-strategy",
+    "href": "projects/rnaseq.html#reproducibility-strategy",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Reproducibility strategy",
+    "text": "Reproducibility strategy\nThe companion GitHub repository is organised in two stages:\n\nProcessed-data reproduction: download the author-provided annotated sequences and metadata, then reproduce per-sample repertoire summaries, gene usage, CDRH3 distributions and cross-sample recurrence.\nRaw-read processing (optional): process the SRA FASTQ files with the Immcantation/pRESTO workflow using the published thresholds. This stage requires the correct primer sequences, barcode layout and sample configuration. These must be taken from the article’s supplementary methods or sequencing metadata; they must not be guessed.\n\nThe repository README documents the commands and software environment. The processed-data stage is the reproducible starting point; the raw-read stage is not claimed to be bit-for-bit identical until all library-specific primer and barcode information has been verified."
+  },
+  {
+    "objectID": "projects/rnaseq.html#results-to-reproduce",
+    "href": "projects/rnaseq.html#results-to-reproduce",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Results to reproduce",
+    "text": "Results to reproduce\nThe analysis should generate: - sample-level sequence and clonotype counts; - IGHV, IGHD and IGHJ usage summaries; - CDRH3 length distributions; - mutation summaries, when the required mutation annotations are available; - recurrent/convergent clonotype tables across patients; - figures and intermediate tables saved under results/.\nThe paper reports 1,254 convergent clonotypes shared by at least four COVID-19 patients and not detected in the healthy-control or influenza-vaccination cohorts. This specific number can only be checked after reproducing the same cohort inclusion criteria and comparator-dataset processing."
+  },
+  {
+    "objectID": "projects/rnaseq.html#important-limitations",
+    "href": "projects/rnaseq.html#important-limitations",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "Important limitations",
+    "text": "Important limitations\n\nThe COVID-19 BioProject alone does not contain all comparator cohorts used in the paper.\nRecurrent CDRH3 sequences should not automatically be interpreted as identical biological clones.\nThe raw-read workflow depends on primer and barcode details. The processed Zenodo table avoids having to reconstruct those laboratory-specific steps.\nExact reproduction of every figure requires the original cohort filters, external datasets and figure-specific statistical tests described in the article and supplement."
+  },
+  {
+    "objectID": "projects/rnaseq.html#references",
+    "href": "projects/rnaseq.html#references",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
+    "section": "References",
+    "text": "References\nGalson JD et al. (2020). Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures. Frontiers in Immunology, 11:605170. https://doi.org/10.3389/fimmu.2020.605170."
   },
   {
     "objectID": "projects/rnaseq.html#links",
     "href": "projects/rnaseq.html#links",
-    "title": "RNA-seq differential expression analysis",
+    "title": "Reproduction of BCR repertoire analysis in COVID-19",
     "section": "Links",
-    "text": "Links\n\nCode repository"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Reproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq differential expression analysis\n\n\nEnd-to-end bulk RNA-seq pipeline\n\n\n\nR\n\nDESeq2\n\nBioconductor\n\nggplot2\n\n\n\nEnd-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
+    "text": "Links\n\nGit/Companion reproduction repository\nImmcantation documentation\nZenodo dataset\nNCBI BioProject"
   }
 ]
