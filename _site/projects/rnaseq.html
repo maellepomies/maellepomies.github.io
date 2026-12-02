@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-02-10">
-<meta name="description" content="End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.">
+<meta name="dcterms.date" content="2026-12-01">
+<meta name="description" content="Description of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.">
 
-<title>RNA-seq differential expression analysis – Prénom Nom</title>
+<title>Reproduction of BCR repertoire analysis in COVID-19 – Prénom Nom</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -125,10 +125,22 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul class="collapse">
+  <ul>
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a></li>
-  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#dataset" id="toc-dataset" class="nav-link" data-scroll-target="#dataset">Dataset</a></li>
+  <li><a href="#biological-question" id="toc-biological-question" class="nav-link" data-scroll-target="#biological-question">Biological question</a></li>
+  <li><a href="#published-methodology" id="toc-published-methodology" class="nav-link" data-scroll-target="#published-methodology">Published methodology</a>
+  <ul class="collapse">
+  <li><a href="#sample-preparation-and-sequencing" id="toc-sample-preparation-and-sequencing" class="nav-link" data-scroll-target="#sample-preparation-and-sequencing">Sample preparation and sequencing</a></li>
+  <li><a href="#sequence-processing" id="toc-sequence-processing" class="nav-link" data-scroll-target="#sequence-processing">Sequence processing</a></li>
+  <li><a href="#annotation-and-mutation-analysis" id="toc-annotation-and-mutation-analysis" class="nav-link" data-scroll-target="#annotation-and-mutation-analysis">Annotation and mutation analysis</a></li>
+  <li><a href="#clonotyping-and-convergence" id="toc-clonotyping-and-convergence" class="nav-link" data-scroll-target="#clonotyping-and-convergence">Clonotyping and convergence</a></li>
+  <li><a href="#public-comparator-datasets" id="toc-public-comparator-datasets" class="nav-link" data-scroll-target="#public-comparator-datasets">Public comparator datasets</a></li>
+  </ul></li>
+  <li><a href="#reproducibility-strategy" id="toc-reproducibility-strategy" class="nav-link" data-scroll-target="#reproducibility-strategy">Reproducibility strategy</a></li>
+  <li><a href="#results-to-reproduce" id="toc-results-to-reproduce" class="nav-link" data-scroll-target="#results-to-reproduce">Results to reproduce</a></li>
+  <li><a href="#important-limitations" id="toc-important-limitations" class="nav-link" data-scroll-target="#important-limitations">Important limitations</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   <li><a href="#links" id="toc-links" class="nav-link" data-scroll-target="#links">Links</a></li>
   </ul>
 </nav>
@@ -138,19 +150,21 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">RNA-seq differential expression analysis</h1>
-<p class="subtitle lead">End-to-end bulk RNA-seq pipeline</p>
+<h1 class="title">Reproduction of BCR repertoire analysis in COVID-19</h1>
+<p class="subtitle lead">Galson et al.&nbsp;(2020) — computational workflow</p>
   <div class="quarto-categories">
     <div class="quarto-category">R</div>
-    <div class="quarto-category">DESeq2</div>
-    <div class="quarto-category">Bioconductor</div>
-    <div class="quarto-category">ggplot2</div>
+    <div class="quarto-category">BCR-seq</div>
+    <div class="quarto-category">Immcantation</div>
+    <div class="quarto-category">IgBLAST</div>
+    <div class="quarto-category">SHazaM</div>
+    <div class="quarto-category">Alakazam</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    End-to-end analysis of RNA-seq data, from quality control to differential expression and functional enrichment.
+    Description of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.
   </div>
 </div>
 
@@ -161,7 +175,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">February 10, 2026</p>
+      <p class="date">December 1, 2026</p>
     </div>
   </div>
   
@@ -175,26 +189,82 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>Short summary of the project: dataset, biological question, and main outcome.</p>
+<p>This project aims to reproduce the B-cell receptor (BCR) repertoire analysis reported by Galson et al.&nbsp;(2020), <em>Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures</em>.</p>
+<p>The study analysed immunoglobulin heavy-chain repertoires from 31 hospitalised patients with acute COVID-19. The authors reported altered IGHV usage, clonal expansion and convergent clonotypes shared between patients.</p>
+<p><strong>This is BCR repertoire sequencing (AIRR-seq), not conventional bulk RNA-seq.</strong> Differential expression with DESeq2 is not the appropriate analysis.</p>
 </section>
-<section id="methods" class="level2">
-<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<section id="dataset" class="level2">
+<h2 class="anchored" data-anchor-id="dataset">Dataset</h2>
 <ul>
-<li>Read quality control and trimming</li>
-<li>Alignment / pseudo-alignment and quantification</li>
-<li>Differential expression with <code>DESeq2</code></li>
-<li>Functional enrichment analysis</li>
-<li>Visualization with <code>ggplot2</code></li>
+<li>Article: <a href="https://pubmed.ncbi.nlm.nih.gov/33384691/">PubMed PMID 33384691</a></li>
+<li>DOI: <a href="https://doi.org/10.3389/fimmu.2020.605170">10.3389/fimmu.2020.605170</a></li>
+<li>Raw sequencing reads: <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA638224">NCBI BioProject PRJNA638224</a></li>
+<li>Processed and annotated sequences: <a href="https://zenodo.org/records/3899008">Zenodo record 3899008</a></li>
+</ul>
+<p>The Zenodo record provides a processed sequence table and sample metadata. It documents the sequence-processing framework and the fields supplied in the table. The processed data are the recommended starting point for reproducing the downstream repertoire analyses. Raw-read processing can be run separately when the required primer/barcode configuration is available.</p>
+</section>
+<section id="biological-question" class="level2">
+<h2 class="anchored" data-anchor-id="biological-question">Biological question</h2>
+<p>Which features of the BCR heavy-chain repertoire are associated with acute COVID-19, and are similar clonotypes observed across different patients?</p>
+</section>
+<section id="published-methodology" class="level2">
+<h2 class="anchored" data-anchor-id="published-methodology">Published methodology</h2>
+<section id="sample-preparation-and-sequencing" class="level3">
+<h3 class="anchored" data-anchor-id="sample-preparation-and-sequencing">Sample preparation and sequencing</h3>
+<p>The study used PBMCs from peripheral blood. Total RNA was extracted, cDNA was generated with IgA- and IgG-specific primers containing unique molecular identifiers (UMIs), and IGH amplicons were sequenced on an Illumina MiSeq using paired-end 2 × 300 bp reads.</p>
+</section>
+<section id="sequence-processing" class="level3">
+<h3 class="anchored" data-anchor-id="sequence-processing">Sequence processing</h3>
+<p>The authors report using Immcantation (Docker image v3.0.0). Paired reads were joined with a minimum overlap of 20 nt and maximum error of 0.2. Reads with mean Phred quality below 20 were removed. Primer regions, UMIs and sample barcodes were identified and trimmed. Reads were grouped using sample barcode, UMI and constant-region primer; USEARCH subdivided groups at 80% nucleotide identity. Consensus sequences were generated and duplicate reads were collapsed.</p>
+</section>
+<section id="annotation-and-mutation-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="annotation-and-mutation-analysis">Annotation and mutation analysis</h3>
+<p>IgBLAST was used to assign V, D and J genes and identify CDR and framework regions. Isotype was assigned by comparison with germline constant-region sequences. Unproductive sequences were removed. SHazaM was used to determine mutation counts.</p>
+</section>
+<section id="clonotyping-and-convergence" class="level3">
+<h3 class="anchored" data-anchor-id="clonotyping-and-convergence">Clonotyping and convergence</h3>
+<p>The study clustered sequences from COVID-19 patients and comparator cohorts. Clonotype membership required: - identical V-gene assignment; - identical J-gene assignment; - identical CDRH3 length; - no more than one amino-acid mismatch per ten CDRH3 amino acids.</p>
+<p>Cluster centres were defined as the most common sequence in each cluster. Lineages were reconstructed with the Alakazam R package.</p>
+</section>
+<section id="public-comparator-datasets" class="level3">
+<h3 class="anchored" data-anchor-id="public-comparator-datasets">Public comparator datasets</h3>
+<p>The published analysis also included healthy controls, influenza-vaccinated participants, metastatic breast cancer samples and an external COVID-19 cohort. A full reproduction of the paper’s cross-cohort analyses requires obtaining and harmonising those additional datasets, not only PRJNA638224.</p>
+</section>
+</section>
+<section id="reproducibility-strategy" class="level2">
+<h2 class="anchored" data-anchor-id="reproducibility-strategy">Reproducibility strategy</h2>
+<p>The companion GitHub repository is organised in two stages:</p>
+<ol type="1">
+<li><strong>Processed-data reproduction:</strong> download the author-provided annotated sequences and metadata, then reproduce per-sample repertoire summaries, gene usage, CDRH3 distributions and cross-sample recurrence.</li>
+<li><strong>Raw-read processing (optional):</strong> process the SRA FASTQ files with the Immcantation/pRESTO workflow using the published thresholds. This stage requires the correct primer sequences, barcode layout and sample configuration. These must be taken from the article’s supplementary methods or sequencing metadata; they must not be guessed.</li>
+</ol>
+<p>The repository README documents the commands and software environment. The processed-data stage is the reproducible starting point; the raw-read stage is not claimed to be bit-for-bit identical until all library-specific primer and barcode information has been verified.</p>
+</section>
+<section id="results-to-reproduce" class="level2">
+<h2 class="anchored" data-anchor-id="results-to-reproduce">Results to reproduce</h2>
+<p>The analysis should generate: - sample-level sequence and clonotype counts; - IGHV, IGHD and IGHJ usage summaries; - CDRH3 length distributions; - mutation summaries, when the required mutation annotations are available; - recurrent/convergent clonotype tables across patients; - figures and intermediate tables saved under <code>results/</code>.</p>
+<p>The paper reports 1,254 convergent clonotypes shared by at least four COVID-19 patients and not detected in the healthy-control or influenza-vaccination cohorts. This specific number can only be checked after reproducing the same cohort inclusion criteria and comparator-dataset processing.</p>
+</section>
+<section id="important-limitations" class="level2">
+<h2 class="anchored" data-anchor-id="important-limitations">Important limitations</h2>
+<ul>
+<li>The COVID-19 BioProject alone does not contain all comparator cohorts used in the paper.</li>
+<li>Recurrent CDRH3 sequences should not automatically be interpreted as identical biological clones.</li>
+<li>The raw-read workflow depends on primer and barcode details. The processed Zenodo table avoids having to reconstruct those laboratory-specific steps.</li>
+<li>Exact reproduction of every figure requires the original cohort filters, external datasets and figure-specific statistical tests described in the article and supplement.</li>
 </ul>
 </section>
-<section id="results" class="level2">
-<h2 class="anchored" data-anchor-id="results">Results</h2>
-<p>Describe the key results here.</p>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Galson JD et al.&nbsp;(2020). <em>Deep Sequencing of B Cell Receptor Repertoires From COVID-19 Patients Reveals Strong Convergent Immune Signatures</em>. Frontiers in Immunology, 11:605170. <a href="https://doi.org/10.3389/fimmu.2020.605170">https://doi.org/10.3389/fimmu.2020.605170</a>.</p>
 </section>
 <section id="links" class="level2">
 <h2 class="anchored" data-anchor-id="links">Links</h2>
 <ul>
-<li><a href="https://github.com/maellepomies">Code repository</a></li>
+<li><a href="https://github.com/maellepomies/RNAseq_Bcell_receptor_covid">Git/Companion reproduction repository</a></li>
+<li><a href="https://immcantation.readthedocs.io/">Immcantation documentation</a></li>
+<li><a href="https://zenodo.org/records/3899008">Zenodo dataset</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA638224">NCBI BioProject</a></li>
 </ul>
 
 

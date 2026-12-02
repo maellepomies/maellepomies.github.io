@@ -2,8 +2,10 @@
   {
     "listing": "/projects.html",
     "items": [
-      "/projects/workflows.html",
       "/projects/rnaseq.html",
+      "/projects/functionsexplorer.html",
+      "/projects/late_lactation.html",
+      "/projects/workflows.html",
       "/projects/fifi.html"
     ]
   }
