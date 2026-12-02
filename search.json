@@ -186,28 +186,21 @@
     "href": "index.html",
     "title": "About me",
     "section": "",
-    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
+    "text": "Bioinformatician\n\n\n📍 France\n\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation.\n\n\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers.\n\n\n\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
   },
   {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
     "title": "About me",
-    "section": "Research interests",
-    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "About me",
-    "section": "News",
-    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
+    "section": "",
+    "text": "🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
     "title": "About me",
-    "section": "Contact",
-    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
+    "section": "",
+    "text": "I am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
   },
   {
     "objectID": "publications.html",
