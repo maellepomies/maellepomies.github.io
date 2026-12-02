@@ -3,6 +3,7 @@
     "listing": "/projects.html",
     "items": [
       "/projects/rnaseq.html",
+      "/projects/late_lactation.html",
       "/projects/workflows.html",
       "/projects/fifi.html"
     ]

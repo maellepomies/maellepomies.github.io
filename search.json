@@ -77,48 +77,6 @@
     "text": "Links\n\nCode repository"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Reproduction of BCR repertoire analysis in COVID-19\n\n\nGalson et al. (2020) — computational workflow\n\n\n\nR\n\nBCR-seq\n\nImmcantation\n\nIgBLAST\n\nSHazaM\n\nAlakazam\n\n\n\nDescription of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "About me",
-    "section": "",
-    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "About me",
-    "section": "Research interests",
-    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "About me",
-    "section": "News",
-    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "About me",
-    "section": "Contact",
-    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
-  },
-  {
     "objectID": "projects/fifi.html",
     "href": "projects/fifi.html",
     "title": "FiFi : Functional Inference from Fungal ITS",
@@ -152,6 +110,90 @@
     "title": "FiFi : Functional Inference from Fungal ITS",
     "section": "Links",
     "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About me",
+    "section": "",
+    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "About me",
+    "section": "Research interests",
+    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "About me",
+    "section": "News",
+    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "About me",
+    "section": "Contact",
+    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Reproduction of BCR repertoire analysis in COVID-19\n\n\nGalson et al. (2020) — computational workflow\n\n\n\nR\n\nBCR-seq\n\nImmcantation\n\nIgBLAST\n\nSHazaM\n\nAlakazam\n\n\n\nDescription of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.\n\n\n\n\n\n\n\n\n\n\n\n\nLate lactation represents the main window for sow-to-piglet transmission of persistent gut strains\n\n\nLong-read metabarcoding and bioinformatics approaches for bacterial strain tracking\n\n\n\nMicrobiome\n\nBioinformatics\n\nLong-read sequencing\n\nMetabarcoding\n\nASV\n\nStrain tracking\n\n\n\nBioinformatics workflow for ASV identification, putative strain clustering and maternal bacterial transmission analysis.\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/late_lactation.html",
+    "href": "projects/late_lactation.html",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "",
+    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
+  },
+  {
+    "objectID": "projects/late_lactation.html#overview",
+    "href": "projects/late_lactation.html#overview",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "",
+    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
+  },
+  {
+    "objectID": "projects/late_lactation.html#methods",
+    "href": "projects/late_lactation.html#methods",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Methods",
+    "text": "Methods\n\nStudy design and sample collection\nA total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets.\nSampling was performed at different stages to investigate bacterial microbiota dynamics and maternal transmission:\n\nG110: Late gestation in sows.\nL6: Early lactation in sows and piglets.\nL28: Late lactation in sows and piglets.\nPost-weaning: Five days after weaning in piglets.\n\nThis longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.\n\n\n\n\n\n\nFigure 1: Experimental design and sampling strategy\n\n\n\n\n\nLong-read metabarcoding sequencing\nThe bacterial microbiota was characterised using a long-read metabarcoding approach targeting the complete 16S-ITS-23S region.\nCompared with conventional short-read 16S rRNA sequencing, this approach provides longer sequence information and potentially improves taxonomic resolution.\nThe resulting sequencing data were used to characterise bacterial populations and investigate bacterial sharing between sows and their offspring.\n\n\nBioinformatics workflow\nThe bioinformatics workflow consisted of several steps, from sequence processing to putative strain identification and transmission analysis.\n\n1. ASV identification\nAmplicon Sequence Variants (ASVs) were identified from the sequencing data.\nASVs represent unique sequence variants and were used as the basic units for downstream taxonomic and ecological analyses.\nA total of 6,064 ASVs were obtained from the dataset.\n\n\n2. Taxonomic assignment\nASVs were affiliated with bacterial taxa to characterise the microbial composition of the samples.\nTaxonomic assignment was an important step for the subsequent identification of putative strains, since only ASVs assigned to the same bacterial species were considered for clustering.\nThis species-level affiliation allowed the investigation of bacterial populations at a finer resolution than conventional community-level analyses.\n\n\n3. Putative Strain (PS) identification\nTo investigate bacterial transmission at a finer taxonomic resolution, a specific approach was developed to identify Putative Strains (PS).\nASVs affiliated with the same bacterial species were grouped according to the covariance of their abundance profiles across samples.\nASVs showing a strong abundance covariance (Pearson correlation coefficient r &gt; 0.9) were clustered together and considered as belonging to the same putative strain.\nThis approach resulted in the identification of 4,857 putative strains from the initial 6,064 ASVs.\nThe PS approach provides an approximation of strain-level resolution using metabarcoding data, without requiring whole-genome sequencing.\n\n\n4. Strain persistence analysis\nThe persistence of putative strains was investigated by comparing their presence across successive sampling time points.\nThis analysis was performed separately in sows and piglets to identify:\n\nPersistent bacterial strains within individual hosts.\nStrains acquired or lost over time.\nBacterial populations maintained after weaning.\n\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn piglets, only 4.2 ± 2.5% of putative strains persisted from early lactation to five days after weaning.\nThese analyses provided insights into the stability of bacterial populations in adult and young hosts.\n\n\n5. Maternal transmission analysis\nPutative strains were compared between sows and their offspring to identify potential maternal transmission events.\nStrain sharing was assessed within sow-piglet families and compared with sharing between unrelated individuals.\nThe timing of transmission was investigated by comparing early and late lactation.\nParticular attention was given to bacterial strains detected in piglets that persisted until the post-weaning period.\n\n\n6. Statistical analysis\nStrain sharing and persistence were compared across individuals, families and sampling periods.\nWithin-family strain sharing was compared with sharing between unrelated individuals to assess the specificity of maternal bacterial transmission.\nThe analyses aimed to identify the importance of maternal relationships and sampling time in bacterial strain acquisition and persistence."
+  },
+  {
+    "objectID": "projects/late_lactation.html#results",
+    "href": "projects/late_lactation.html#results",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Results",
+    "text": "Results\n\nBioinformatics results\n\nASV and Putative Strain identification\nA total of 6,064 ASVs were identified from the long-read metabarcoding dataset.\nThe developed Putative Strain approach grouped ASVs affiliated with the same bacterial species according to their abundance covariance (r &gt; 0.9).\nThis clustering resulted in 4,857 putative strains.\nThis approach allowed bacterial populations to be investigated at a finer resolution than conventional species-level taxonomic profiling.\n\n\nBacterial strain persistence\nThe persistence analysis revealed different patterns between sows and piglets.\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between early lactation and five days after weaning.\nThese findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.\n\n\n\n\n\n\nFigure 2: Strain persistence results\n\n\n\n\n\nMaternal strain sharing and transmission\nPutative strain sharing was significantly higher within sow-piglet families than between unrelated individuals (p &lt; 0.05).\nMaternal transmission increased throughout lactation and peaked at L28, reaching 35 ± 7%.\nPersistent maternally transmitted strains represented:\n\n2.7 ± 1.6% for strains transmitted early in lactation and persisting after weaning.\n15.4 ± 5.6% for strains transmitted by late lactation and persisting after weaning.\n\nThese results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.\n\n\n\n\n\n\nFigure 3: Maternal bacterial transmission\n\n\n\n\n\n\nBiological results\nSeveral bacterial taxa were associated with persistence and maternal transmission.\nAmong the taxa reported in the study were:\n\nLimosilactobacillus reuteri\nLactobacillus amylovorus\nParaeggerthella hominis\nPrevotella spp.\nSphaerochaeta globosa\nBariatricus comes\n\nThe bacterial taxa associated with persistent transmission differed depending on the timing of transmission.\nOverall, late lactation appeared to be a critical period for the transfer of maternal bacterial strains that persist in piglets after weaning."
+  },
+  {
+    "objectID": "projects/late_lactation.html#discussion",
+    "href": "projects/late_lactation.html#discussion",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Discussion",
+    "text": "Discussion\nThis study highlights the importance of maternal bacterial transmission in shaping the early-life gut microbiota of piglets.\nThe longitudinal analysis of putative strains provides information beyond conventional taxonomic profiling by allowing bacterial populations to be tracked across individuals and sampling periods.\nThe proposed PS approach represents an interesting strategy for extracting additional information from long-read metabarcoding data.\nHowever, putative strains identified through abundance covariance should not be considered equivalent to genome-resolved bacterial strains. Further validation using isolate sequencing or metagenomic approaches would be needed to confirm strain identity.\nThe results also suggest that late lactation represents an important period for maternal microbial transfer and the establishment of bacterial populations that persist after weaning."
+  },
+  {
+    "objectID": "projects/late_lactation.html#links",
+    "href": "projects/late_lactation.html#links",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Links",
+    "text": "Links\n\nbioRxiv article\nDOI: 10.64898/2026.09.23.753686\nGit\nSupplementary figures are available online"
   },
   {
     "objectID": "projects/rnaseq.html",
