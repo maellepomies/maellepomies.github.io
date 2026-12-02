@@ -144,7 +144,7 @@ In contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between e
 
 These findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.
 
-![Strain persistence results](../assets/late_lactation/strain_persistence_late_lactation.jpg){#fig-persistence-results width="90%"}
+![Strain persistence results](../assets/strain_persistence_late_lactation.jpg){#fig-persistence-results width="90%"}
 
 #### Maternal strain sharing and transmission
 
@@ -159,7 +159,7 @@ Persistent maternally transmitted strains represented:
 
 These results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.
 
-![Maternal bacterial transmission](../assets/late_lactation/maternal_transmission_late_lactation.jpg){#fig-transmission width="90%"}
+![Maternal bacterial transmission](../assets/maternal_transmission_late_lactation.jpg){#fig-transmission width="90%"}
 
 ### Biological results
 
