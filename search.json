@@ -42,160 +42,6 @@
     "text": "Languages\n\nFrench — Native\nEnglish — B2\nItalian _ B2\n\n\nFull CV also available as 📄French CV as PDF."
   },
   {
-    "objectID": "projects/workflows.html",
-    "href": "projects/workflows.html",
-    "title": "Reproducible bioinformatics workflows",
-    "section": "",
-    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
-  },
-  {
-    "objectID": "projects/workflows.html#overview",
-    "href": "projects/workflows.html#overview",
-    "title": "Reproducible bioinformatics workflows",
-    "section": "",
-    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
-  },
-  {
-    "objectID": "projects/workflows.html#methods",
-    "href": "projects/workflows.html#methods",
-    "title": "Reproducible bioinformatics workflows",
-    "section": "Methods",
-    "text": "Methods\n\nPipeline design with Nextflow / Snakemake\nContainerization with Docker\nVersion control and CI with Git / GitHub Actions"
-  },
-  {
-    "objectID": "projects/workflows.html#results",
-    "href": "projects/workflows.html#results",
-    "title": "Reproducible bioinformatics workflows",
-    "section": "Results",
-    "text": "Results\nDescribe the key results or impact (e.g. reduced runtime, easier reuse across projects)."
-  },
-  {
-    "objectID": "projects/workflows.html#links",
-    "href": "projects/workflows.html#links",
-    "title": "Reproducible bioinformatics workflows",
-    "section": "Links",
-    "text": "Links\n\nCode repository"
-  },
-  {
-    "objectID": "projects/fifi.html",
-    "href": "projects/fifi.html",
-    "title": "FiFi : Functional Inference from Fungal ITS",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/fifi.html#overview",
-    "href": "projects/fifi.html#overview",
-    "title": "FiFi : Functional Inference from Fungal ITS",
-    "section": "",
-    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
-  },
-  {
-    "objectID": "projects/fifi.html#methods",
-    "href": "projects/fifi.html#methods",
-    "title": "FiFi : Functional Inference from Fungal ITS",
-    "section": "Methods",
-    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
-  },
-  {
-    "objectID": "projects/fifi.html#results",
-    "href": "projects/fifi.html#results",
-    "title": "FiFi : Functional Inference from Fungal ITS",
-    "section": "Results",
-    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
-  },
-  {
-    "objectID": "projects/fifi.html#links",
-    "href": "projects/fifi.html#links",
-    "title": "FiFi : Functional Inference from Fungal ITS",
-    "section": "Links",
-    "text": "Links\n\nCode repository"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "About me",
-    "section": "",
-    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "About me",
-    "section": "Research interests",
-    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "About me",
-    "section": "News",
-    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "About me",
-    "section": "Contact",
-    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Reproduction of BCR repertoire analysis in COVID-19\n\n\nGalson et al. (2020) — computational workflow\n\n\n\nR\n\nBCR-seq\n\nImmcantation\n\nIgBLAST\n\nSHazaM\n\nAlakazam\n\n\n\nDescription of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.\n\n\n\n\n\n\n\n\n\n\n\n\nLate lactation represents the main window for sow-to-piglet transmission of persistent gut strains\n\n\nLong-read metabarcoding and bioinformatics approaches for bacterial strain tracking\n\n\n\nMicrobiome\n\nLong-read sequencing\n\nMetabarcoding\n\nStrain tracking\n\nFROGS\n\nR\n\nBacteria\n\n\n\nBioinformatics workflow for ASV identification, putative strain clustering and maternal bacterial transmission analysis.\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects/late_lactation.html",
-    "href": "projects/late_lactation.html",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "",
-    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
-  },
-  {
-    "objectID": "projects/late_lactation.html#overview",
-    "href": "projects/late_lactation.html#overview",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "",
-    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
-  },
-  {
-    "objectID": "projects/late_lactation.html#methods",
-    "href": "projects/late_lactation.html#methods",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "Methods",
-    "text": "Methods\n\nStudy design and sample collection\nA total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets.\nSampling was performed at different stages to investigate bacterial microbiota dynamics and maternal transmission:\n\nG110: Late gestation in sows.\nL6: Early lactation in sows and piglets.\nL28: Late lactation in sows and piglets.\nPost-weaning: Five days after weaning in piglets.\n\nThis longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.\n\n\n\n\n\n\nFigure 1: Experimental design and sampling strategy\n\n\n\n\n\nLong-read metabarcoding sequencing\nThe bacterial microbiota was characterised using a long-read metabarcoding approach targeting the complete 16S-ITS-23S region.\nCompared with conventional short-read 16S rRNA sequencing, this approach provides longer sequence information and potentially improves taxonomic resolution.\nThe resulting sequencing data were used to characterise bacterial populations and investigate bacterial sharing between sows and their offspring.\n\n\nBioinformatics workflow\nThe bioinformatics workflow consisted of several steps, from sequence processing to putative strain identification and transmission analysis.\n\n1. ASV identification\nAmplicon Sequence Variants (ASVs) were identified from the sequencing data.\nASVs represent unique sequence variants and were used as the basic units for downstream taxonomic and ecological analyses.\nA total of 6,064 ASVs were obtained from the dataset.\n\n\n2. Taxonomic assignment\nASVs were affiliated with bacterial taxa to characterise the microbial composition of the samples.\nTaxonomic assignment was an important step for the subsequent identification of putative strains, since only ASVs assigned to the same bacterial species were considered for clustering.\nThis species-level affiliation allowed the investigation of bacterial populations at a finer resolution than conventional community-level analyses.\n\n\n3. Putative Strain (PS) identification\nTo investigate bacterial transmission at a finer taxonomic resolution, a specific approach was developed to identify Putative Strains (PS).\nASVs affiliated with the same bacterial species were grouped according to the covariance of their abundance profiles across samples.\nASVs showing a strong abundance covariance (Pearson correlation coefficient r &gt; 0.9) were clustered together and considered as belonging to the same putative strain.\nThis approach resulted in the identification of 4,857 putative strains from the initial 6,064 ASVs.\nThe PS approach provides an approximation of strain-level resolution using metabarcoding data, without requiring whole-genome sequencing.\n\n\n4. Strain persistence analysis\nThe persistence of putative strains was investigated by comparing their presence across successive sampling time points.\nThis analysis was performed separately in sows and piglets to identify:\n\nPersistent bacterial strains within individual hosts.\nStrains acquired or lost over time.\nBacterial populations maintained after weaning.\n\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn piglets, only 4.2 ± 2.5% of putative strains persisted from early lactation to five days after weaning.\nThese analyses provided insights into the stability of bacterial populations in adult and young hosts.\n\n\n5. Maternal transmission analysis\nPutative strains were compared between sows and their offspring to identify potential maternal transmission events.\nStrain sharing was assessed within sow-piglet families and compared with sharing between unrelated individuals.\nThe timing of transmission was investigated by comparing early and late lactation.\nParticular attention was given to bacterial strains detected in piglets that persisted until the post-weaning period.\n\n\n6. Statistical analysis\nStrain sharing and persistence were compared across individuals, families and sampling periods.\nWithin-family strain sharing was compared with sharing between unrelated individuals to assess the specificity of maternal bacterial transmission.\nThe analyses aimed to identify the importance of maternal relationships and sampling time in bacterial strain acquisition and persistence."
-  },
-  {
-    "objectID": "projects/late_lactation.html#results",
-    "href": "projects/late_lactation.html#results",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "Results",
-    "text": "Results\n\nBioinformatics results\n\nASV and Putative Strain identification\nA total of 6,064 ASVs were identified from the long-read metabarcoding dataset.\nThe developed Putative Strain approach grouped ASVs affiliated with the same bacterial species according to their abundance covariance (r &gt; 0.9).\nThis clustering resulted in 4,857 putative strains.\nThis approach allowed bacterial populations to be investigated at a finer resolution than conventional species-level taxonomic profiling.\n\n\nBacterial strain persistence\nThe persistence analysis revealed different patterns between sows and piglets.\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between early lactation and five days after weaning.\nThese findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.\n\n\n\n\n\n\nFigure 2: Strain persistence results\n\n\n\n\n\nMaternal strain sharing and transmission\nPutative strain sharing was significantly higher within sow-piglet families than between unrelated individuals (p &lt; 0.05).\nMaternal transmission increased throughout lactation and peaked at L28, reaching 35 ± 7%.\nPersistent maternally transmitted strains represented:\n\n2.7 ± 1.6% for strains transmitted early in lactation and persisting after weaning.\n15.4 ± 5.6% for strains transmitted by late lactation and persisting after weaning.\n\nThese results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.\n\n\n\n\n\n\nFigure 3: Maternal bacterial transmission\n\n\n\n\n\n\nBiological results\nSeveral bacterial taxa were associated with persistence and maternal transmission.\nAmong the taxa reported in the study were:\n\nLimosilactobacillus reuteri\nLactobacillus amylovorus\nParaeggerthella hominis\nPrevotella spp.\nSphaerochaeta globosa\nBariatricus comes\n\nThe bacterial taxa associated with persistent transmission differed depending on the timing of transmission.\nOverall, late lactation appeared to be a critical period for the transfer of maternal bacterial strains that persist in piglets after weaning."
-  },
-  {
-    "objectID": "projects/late_lactation.html#discussion",
-    "href": "projects/late_lactation.html#discussion",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "Discussion",
-    "text": "Discussion\nThis study highlights the importance of maternal bacterial transmission in shaping the early-life gut microbiota of piglets.\nThe longitudinal analysis of putative strains provides information beyond conventional taxonomic profiling by allowing bacterial populations to be tracked across individuals and sampling periods.\nThe proposed PS approach represents an interesting strategy for extracting additional information from long-read metabarcoding data.\nHowever, putative strains identified through abundance covariance should not be considered equivalent to genome-resolved bacterial strains. Further validation using isolate sequencing or metagenomic approaches would be needed to confirm strain identity.\nThe results also suggest that late lactation represents an important period for maternal microbial transfer and the establishment of bacterial populations that persist after weaning."
-  },
-  {
-    "objectID": "projects/late_lactation.html#links",
-    "href": "projects/late_lactation.html#links",
-    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
-    "section": "Links",
-    "text": "Links\n\nbioRxiv article\nDOI: 10.64898/2026.09.23.753686\nGit\nSupplementary figures are available online"
-  },
-  {
     "objectID": "projects/rnaseq.html",
     "href": "projects/rnaseq.html",
     "title": "Reproduction of BCR repertoire analysis in COVID-19",
@@ -264,5 +110,208 @@
     "title": "Reproduction of BCR repertoire analysis in COVID-19",
     "section": "Links",
     "text": "Links\n\nGit/Companion reproduction repository\nImmcantation documentation\nZenodo dataset\nNCBI BioProject"
+  },
+  {
+    "objectID": "projects/late_lactation.html",
+    "href": "projects/late_lactation.html",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "",
+    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
+  },
+  {
+    "objectID": "projects/late_lactation.html#overview",
+    "href": "projects/late_lactation.html#overview",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "",
+    "text": "The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.\nThis study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.\nUsing long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.\nA total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.\nThe study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance."
+  },
+  {
+    "objectID": "projects/late_lactation.html#methods",
+    "href": "projects/late_lactation.html#methods",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Methods",
+    "text": "Methods\n\nStudy design and sample collection\nA total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets.\nSampling was performed at different stages to investigate bacterial microbiota dynamics and maternal transmission:\n\nG110: Late gestation in sows.\nL6: Early lactation in sows and piglets.\nL28: Late lactation in sows and piglets.\nPost-weaning: Five days after weaning in piglets.\n\nThis longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.\n\n\n\n\n\n\nFigure 1: Experimental design and sampling strategy\n\n\n\n\n\nLong-read metabarcoding sequencing\nThe bacterial microbiota was characterised using a long-read metabarcoding approach targeting the complete 16S-ITS-23S region.\nCompared with conventional short-read 16S rRNA sequencing, this approach provides longer sequence information and potentially improves taxonomic resolution.\nThe resulting sequencing data were used to characterise bacterial populations and investigate bacterial sharing between sows and their offspring.\n\n\nBioinformatics workflow\nThe bioinformatics workflow consisted of several steps, from sequence processing to putative strain identification and transmission analysis.\n\n1. ASV identification\nAmplicon Sequence Variants (ASVs) were identified from the sequencing data.\nASVs represent unique sequence variants and were used as the basic units for downstream taxonomic and ecological analyses.\nA total of 6,064 ASVs were obtained from the dataset.\n\n\n2. Taxonomic assignment\nASVs were affiliated with bacterial taxa to characterise the microbial composition of the samples.\nTaxonomic assignment was an important step for the subsequent identification of putative strains, since only ASVs assigned to the same bacterial species were considered for clustering.\nThis species-level affiliation allowed the investigation of bacterial populations at a finer resolution than conventional community-level analyses.\n\n\n3. Putative Strain (PS) identification\nTo investigate bacterial transmission at a finer taxonomic resolution, a specific approach was developed to identify Putative Strains (PS).\nASVs affiliated with the same bacterial species were grouped according to the covariance of their abundance profiles across samples.\nASVs showing a strong abundance covariance (Pearson correlation coefficient r &gt; 0.9) were clustered together and considered as belonging to the same putative strain.\nThis approach resulted in the identification of 4,857 putative strains from the initial 6,064 ASVs.\nThe PS approach provides an approximation of strain-level resolution using metabarcoding data, without requiring whole-genome sequencing.\n\n\n4. Strain persistence analysis\nThe persistence of putative strains was investigated by comparing their presence across successive sampling time points.\nThis analysis was performed separately in sows and piglets to identify:\n\nPersistent bacterial strains within individual hosts.\nStrains acquired or lost over time.\nBacterial populations maintained after weaning.\n\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn piglets, only 4.2 ± 2.5% of putative strains persisted from early lactation to five days after weaning.\nThese analyses provided insights into the stability of bacterial populations in adult and young hosts.\n\n\n5. Maternal transmission analysis\nPutative strains were compared between sows and their offspring to identify potential maternal transmission events.\nStrain sharing was assessed within sow-piglet families and compared with sharing between unrelated individuals.\nThe timing of transmission was investigated by comparing early and late lactation.\nParticular attention was given to bacterial strains detected in piglets that persisted until the post-weaning period.\n\n\n6. Statistical analysis\nStrain sharing and persistence were compared across individuals, families and sampling periods.\nWithin-family strain sharing was compared with sharing between unrelated individuals to assess the specificity of maternal bacterial transmission.\nThe analyses aimed to identify the importance of maternal relationships and sampling time in bacterial strain acquisition and persistence."
+  },
+  {
+    "objectID": "projects/late_lactation.html#results",
+    "href": "projects/late_lactation.html#results",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Results",
+    "text": "Results\n\nBioinformatics results\n\nASV and Putative Strain identification\nA total of 6,064 ASVs were identified from the long-read metabarcoding dataset.\nThe developed Putative Strain approach grouped ASVs affiliated with the same bacterial species according to their abundance covariance (r &gt; 0.9).\nThis clustering resulted in 4,857 putative strains.\nThis approach allowed bacterial populations to be investigated at a finer resolution than conventional species-level taxonomic profiling.\n\n\nBacterial strain persistence\nThe persistence analysis revealed different patterns between sows and piglets.\nIn sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.\nIn contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between early lactation and five days after weaning.\nThese findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.\n\n\n\n\n\n\nFigure 2: Strain persistence results\n\n\n\n\n\nMaternal strain sharing and transmission\nPutative strain sharing was significantly higher within sow-piglet families than between unrelated individuals (p &lt; 0.05).\nMaternal transmission increased throughout lactation and peaked at L28, reaching 35 ± 7%.\nPersistent maternally transmitted strains represented:\n\n2.7 ± 1.6% for strains transmitted early in lactation and persisting after weaning.\n15.4 ± 5.6% for strains transmitted by late lactation and persisting after weaning.\n\nThese results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.\n\n\n\n\n\n\nFigure 3: Maternal bacterial transmission\n\n\n\n\n\n\nBiological results\nSeveral bacterial taxa were associated with persistence and maternal transmission.\nAmong the taxa reported in the study were:\n\nLimosilactobacillus reuteri\nLactobacillus amylovorus\nParaeggerthella hominis\nPrevotella spp.\nSphaerochaeta globosa\nBariatricus comes\n\nThe bacterial taxa associated with persistent transmission differed depending on the timing of transmission.\nOverall, late lactation appeared to be a critical period for the transfer of maternal bacterial strains that persist in piglets after weaning."
+  },
+  {
+    "objectID": "projects/late_lactation.html#discussion",
+    "href": "projects/late_lactation.html#discussion",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Discussion",
+    "text": "Discussion\nThis study highlights the importance of maternal bacterial transmission in shaping the early-life gut microbiota of piglets.\nThe longitudinal analysis of putative strains provides information beyond conventional taxonomic profiling by allowing bacterial populations to be tracked across individuals and sampling periods.\nThe proposed PS approach represents an interesting strategy for extracting additional information from long-read metabarcoding data.\nHowever, putative strains identified through abundance covariance should not be considered equivalent to genome-resolved bacterial strains. Further validation using isolate sequencing or metagenomic approaches would be needed to confirm strain identity.\nThe results also suggest that late lactation represents an important period for maternal microbial transfer and the establishment of bacterial populations that persist after weaning."
+  },
+  {
+    "objectID": "projects/late_lactation.html#links",
+    "href": "projects/late_lactation.html#links",
+    "title": "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains",
+    "section": "Links",
+    "text": "Links\n\nbioRxiv article\nDOI: 10.64898/2026.09.23.753686\nGit\nSupplementary figures are available online"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Reproduction of BCR repertoire analysis in COVID-19\n\n\nGalson et al. (2020) — computational workflow\n\n\n\nR\n\nBCR-seq\n\nImmcantation\n\nIgBLAST\n\nSHazaM\n\nAlakazam\n\n\n\nDescription of the study, dataset, published methods and reproducible analysis workflow for B-cell receptor heavy-chain repertoires.\n\n\n\n\n\n\n\n\n\n\n\n\nFunctionsExplorer\n\n\nA Shiny application for exploring microbial functional profiles\n\n\n\nR\n\nShiny\n\nBioinformatics\n\nMicrobiome\n\nFunctional annotation\n\nKEGG\n\nCAZy\n\nKOG\n\nFiFi\n\nPicrust2\n\n\n\nAn interactive bioinformatics tool for exploring, comparing and visualising functional annotation profiles.\n\n\n\n\n\n\n\n\n\n\n\n\nLate lactation represents the main window for sow-to-piglet transmission of persistent gut strains\n\n\nLong-read metabarcoding and bioinformatics approaches for bacterial strain tracking\n\n\n\nMicrobiome\n\nLong-read sequencing\n\nMetabarcoding\n\nStrain tracking\n\nFROGS\n\nR\n\nBacteria\n\n\n\nBioinformatics workflow for ASV identification, putative strain clustering and maternal bacterial transmission analysis.\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible bioinformatics workflows\n\n\nAutomated pipelines for sequencing data\n\n\n\nPython\n\nR\n\nLinux\n\nGit\n\nNextflow\n\n\n\nDevelopment of reproducible and automated workflows for processing and analysing sequencing data.\n\n\n\n\n\n\n\n\n\n\n\n\nFiFi : Functional Inference from Fungal ITS\n\n\nA bioinformatics tool to infer fungal metagenomes from ITS data\n\n\n\nPython\n\nb2S\n\nblast\n\nITS\n\n\n\nSummarise the settings and options available in FiFi\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Pomiès, M., Buée, M. and Auer, L. (2026). FIFI: Functional inference from fungal ITS, a bioinformatics tool to infer fungal metagenomes from ITS data. JOBIM (poster). https://hal.inrae.fr/hal-05680878v1\n\n\nPomiès, M., Auer, L., Agoutin, G., Pascal, G. and Combes, S. (2025). Long-read sequencing of the 16S-ITS-23S operon enables maternal microbiota transmission study at the putative strain-level resolution. JOBIM (poster), Bordeaux. https://hal.inrae.fr/hal-05142789v1\n\n\nPomiès, M., Agoutin, G., Auer, L., Castinel, A., Bouchez, O., Achard, C., Quesnel, H., Pascal, G. and Combes, S. (Coming soon). Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains. PCI Animal Science ? Coming soon."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About me",
+    "section": "",
+    "text": "Bioinformatician\n\n\n📍 France\n\n\n&lt;a href=\"https://github.com/maellepomies\"&gt;GitHub&lt;/a&gt;\n&lt;a href=\"https://www.linkedin.com/in/USERNAME/\"&gt;LinkedIn&lt;/a&gt;\n&lt;a href=\"mailto:your.email@example.com\"&gt;Email&lt;/a&gt;\nI am a bioinformatician interested in the analysis and interpretation of biological data using computational approaches.\nMy work sits at the intersection of bioinformatics, computational biology and data science, with a particular interest in reproducible and scalable analyses of high-throughput sequencing data.\nI use computational methods to address biological questions, from data preprocessing and quality control to statistical analysis, visualization and biological interpretation."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "About me",
+    "section": "Research interests",
+    "text": "Research interests\n\n🧬 Genomics and transcriptomics\n🧫 RNA-seq and single-cell RNA-seq\n📊 Statistical analysis and data visualization\n🧪 Reproducible bioinformatics workflows\n💻 R and Python for biological data analysis\n🔬 Computational approaches to biological questions"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "About me",
+    "section": "News",
+    "text": "News\n\n2026 — Currently developing my bioinformatics portfolio and documenting computational projects.\n2026 — Working on reproducible analyses of high-throughput biological data.\n\nSee the CV page for education and experience, Projects for selected work, and Publications for my papers."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "About me",
+    "section": "Contact",
+    "text": "Contact\nI am always interested in discussing bioinformatics, computational biology, reproducible research and data analysis.\nGitHub · LinkedIn · Email"
+  },
+  {
+    "objectID": "projects/fifi.html",
+    "href": "projects/fifi.html",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/fifi.html#overview",
+    "href": "projects/fifi.html#overview",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "",
+    "text": "Short summary of the project: what biological question it addresses, what data was used, and the main outcome."
+  },
+  {
+    "objectID": "projects/fifi.html#methods",
+    "href": "projects/fifi.html#methods",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Methods",
+    "text": "Methods\n\nQuality control and filtering of single-cell data\nNormalization and dimensionality reduction\nClustering and cell type annotation\nTools: R, Seurat, Bioconductor"
+  },
+  {
+    "objectID": "projects/fifi.html#results",
+    "href": "projects/fifi.html#results",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Results",
+    "text": "Results\nDescribe the key results here — figures, plots, or a link to a report/notebook."
+  },
+  {
+    "objectID": "projects/fifi.html#links",
+    "href": "projects/fifi.html#links",
+    "title": "FiFi : Functional Inference from Fungal ITS",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "projects/workflows.html",
+    "href": "projects/workflows.html",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "",
+    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
+  },
+  {
+    "objectID": "projects/workflows.html#overview",
+    "href": "projects/workflows.html#overview",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "",
+    "text": "Short summary of the project and its goal (e.g. standardizing and automating a recurring analysis)."
+  },
+  {
+    "objectID": "projects/workflows.html#methods",
+    "href": "projects/workflows.html#methods",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Methods",
+    "text": "Methods\n\nPipeline design with Nextflow / Snakemake\nContainerization with Docker\nVersion control and CI with Git / GitHub Actions"
+  },
+  {
+    "objectID": "projects/workflows.html#results",
+    "href": "projects/workflows.html#results",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Results",
+    "text": "Results\nDescribe the key results or impact (e.g. reduced runtime, easier reuse across projects)."
+  },
+  {
+    "objectID": "projects/workflows.html#links",
+    "href": "projects/workflows.html#links",
+    "title": "Reproducible bioinformatics workflows",
+    "section": "Links",
+    "text": "Links\n\nCode repository"
+  },
+  {
+    "objectID": "projects/functionsexplorer.html",
+    "href": "projects/functionsexplorer.html",
+    "title": "FunctionsExplorer",
+    "section": "",
+    "text": "FunctionsExplorer is an interactive Shiny application developed in R for exploring and analysing microbial functional profiles.\nFunctional annotation provides information about the biological roles and metabolic potential of microbial communities. However, exploring and comparing functional profiles across samples, experimental conditions and annotation databases can be challenging.\nFunctionsExplorer aims to facilitate the exploration and visualisation of functional annotation data through an interactive interface.\nThe application supports several types of functional annotations, including:\n\nEC / KEGG: Enzyme Commission numbers and KEGG functional annotations.\nKOG: Eukaryotic Orthologous Groups.\nCAZy: Carbohydrate-Active enZYmes.\nFree tables: Custom functional annotation tables.\n\nThe application allows users to import multiple datasets, filter samples, explore functional differences between groups and investigate enriched metabolic pathways.\nFunctionsExplorer combines interactive data exploration with statistical analyses and functional visualisation to facilitate the biological interpretation of microbial functional profiles."
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#overview",
+    "href": "projects/functionsexplorer.html#overview",
+    "title": "FunctionsExplorer",
+    "section": "",
+    "text": "FunctionsExplorer is an interactive Shiny application developed in R for exploring and analysing microbial functional profiles.\nFunctional annotation provides information about the biological roles and metabolic potential of microbial communities. However, exploring and comparing functional profiles across samples, experimental conditions and annotation databases can be challenging.\nFunctionsExplorer aims to facilitate the exploration and visualisation of functional annotation data through an interactive interface.\nThe application supports several types of functional annotations, including:\n\nEC / KEGG: Enzyme Commission numbers and KEGG functional annotations.\nKOG: Eukaryotic Orthologous Groups.\nCAZy: Carbohydrate-Active enZYmes.\nFree tables: Custom functional annotation tables.\n\nThe application allows users to import multiple datasets, filter samples, explore functional differences between groups and investigate enriched metabolic pathways.\nFunctionsExplorer combines interactive data exploration with statistical analyses and functional visualisation to facilitate the biological interpretation of microbial functional profiles."
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#methods",
+    "href": "projects/functionsexplorer.html#methods",
+    "title": "FunctionsExplorer",
+    "section": "Methods",
+    "text": "Methods\n\nSoftware and implementation\nFunctionsExplorer is developed in R as a Shiny application.\nThe application provides an interactive interface for importing, filtering, analysing and visualising functional annotation datasets.\nMain technologies:\n\nR: Data processing and statistical analyses.\nShiny: Interactive web application framework.\nKEGGREST: Access to KEGG pathway information (optional).\npathview: Pathway visualisation (optional).\n\n\n\nFunctional annotation data\nFunctionsExplorer supports several functional annotation formats.\n\nEC / KEGG annotations\nEC numbers describe enzyme activities and can be used to investigate the functional and metabolic potential of microbial communities.\nKEGG annotations provide information about metabolic pathways and biological processes.\nThese annotations can be explored to identify functional profiles and compare metabolic potential across samples.\n\n\nKOG annotations\nKOG (Eukaryotic Orthologous Groups) annotations provide functional classifications based on groups of orthologous proteins.\nThey allow the exploration of functional categories and the comparison of biological functions across datasets.\n\n\nCAZy annotations\nCAZy annotations describe carbohydrate-active enzymes involved in the synthesis, degradation and modification of carbohydrates.\nThese annotations are particularly useful for investigating microbial carbohydrate metabolism and the potential degradation of complex polysaccharides.\n\n\nCustom functional tables\nFunctionsExplorer also supports free annotation tables, allowing users to explore functional datasets beyond the predefined annotation systems.\n\n\n\nData import and dataset management\nThe application allows the import of multiple datasets for functional exploration and comparison.\nDifferent functional annotation systems can be investigated through the same interactive interface.\nUsers can filter samples to focus on specific experimental groups or subsets of the dataset.\nThis functionality facilitates the exploration of functional profiles according to experimental conditions.\n\n\nMultivariate analysis\nFunctionsExplorer includes multivariate analysis tools to investigate similarities and differences between functional profiles.\n\nPrincipal Coordinates Analysis (PCoA)\nPCoA is used to visualise similarities and dissimilarities between samples based on their functional profiles.\nThis ordination approach allows the exploration of sample distribution and potential functional differences between experimental groups.\n\n\nPERMANOVA\nPERMANOVA is available to statistically assess differences in functional profiles between groups.\nIt complements the PCoA visualisation by providing a statistical framework for evaluating group-level differences.\n\n\n\nDifferential functional analysis\nFunctionsExplorer includes volcano plots to explore differences in functional features between groups.\nVolcano plots provide a visual representation of the relationship between statistical significance and the magnitude of differences.\nThey help identify potentially important functional features associated with specific experimental conditions.\n\n\nPathway enrichment analysis\nThe application includes a pathway enrichment module to investigate the biological significance of functional annotations.\nThis functionality allows users to explore enriched metabolic pathways and identify biological processes potentially associated with their datasets.\nAn optional KEGG pathway visualisation is available through the pathview and KEGGREST R packages.\n\n\nKeyword group exploration\nFunctionsExplorer also provides tools to explore groups of keywords within functional annotation datasets.\nThis functionality facilitates the organisation and exploration of functional annotations based on biological terms or categories of interest.\nIt provides an additional way to investigate functional profiles, particularly when working with custom annotation tables."
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#results",
+    "href": "projects/functionsexplorer.html#results",
+    "title": "FunctionsExplorer",
+    "section": "Results",
+    "text": "Results\n\nFunctional profile exploration\nFunctionsExplorer provides an interactive environment for exploring microbial functional profiles from different annotation systems.\nThe possibility of importing multiple datasets and filtering samples facilitates comparisons between experimental conditions.\n\n\nMultivariate analysis and group comparisons\nThe PCoA and PERMANOVA functionalities allow users to investigate the structure of functional profiles and assess differences between groups.\nThese analyses provide complementary information about functional similarities and differences across samples.\n\n\nIdentification of differential functions\nVolcano plots facilitate the identification and visualisation of functional features that differ between groups.\nThey provide an overview of potentially relevant functional changes associated with experimental conditions.\n\n\nMetabolic pathway exploration\nThe pathway enrichment module allows users to investigate the biological relevance of functional annotations.\nThe optional KEGG pathway visualisation provides an additional way to explore the organisation of functional information within metabolic pathways.\n\n\nFunctional annotation exploration\nThe support of EC / KEGG, KOG, CAZy and custom annotation tables makes FunctionsExplorer suitable for exploring different types of functional information within a single application."
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#installation",
+    "href": "projects/functionsexplorer.html#installation",
+    "title": "FunctionsExplorer",
+    "section": "Installation",
+    "text": "Installation\nFunctionsExplorer can be installed from GitHub using the remotes package.\ninstall.packages(\"remotes\")\n\nremotes::install_github(\"maelle.pomies/functionsexplorer.git\")\n\nOptional dependencies\nTo enable KEGG pathway visualisation in the “Pathway enrichment” tab, install the following Bioconductor packages:\ninstall.packages(\"BiocManager\")\n\nBiocManager::install(c(\"pathview\", \"KEGGREST\"))"
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#usage",
+    "href": "projects/functionsexplorer.html#usage",
+    "title": "FunctionsExplorer",
+    "section": "Usage",
+    "text": "Usage\nOnce installed, FunctionsExplorer can be launched directly from R.\nlibrary(FunctionsExplorer)\n\nrun_app()\n\nReference files\nThe application uses reference files for functional annotation.\nThe following files should be placed in inst/app/ before installing the package:\n\n\n\nFile\nExpected column\nAnnotation type\n\n\n\n\nec.csv\nEC\nEC / KEGG\n\n\ncazymes.csv\ncazy_family\nCAZy\n\n\nkog.csv\nKOG\nKOG\n\n\n\nIf a reference file is missing, the corresponding annotation type is disabled.\n\n\nDevelopment\nFor development purposes, the application can be launched directly from the source code using devtools.\ndevtools::load_all()\n\nrun_app()"
+  },
+  {
+    "objectID": "projects/functionsexplorer.html#links",
+    "href": "projects/functionsexplorer.html#links",
+    "title": "FunctionsExplorer",
+    "section": "Links",
+    "text": "Links\n\nCode repository – FunctionsExplorer"
   }
 ]
