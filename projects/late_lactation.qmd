@@ -1,0 +1,197 @@
+
+---
+title: "Late lactation represents the main window for sow-to-piglet transmission of persistent gut strains"
+subtitle: "Long-read metabarcoding and bioinformatics approaches for bacterial strain tracking"
+description: "Bioinformatics workflow for ASV identification, putative strain clustering and maternal bacterial transmission analysis."
+date: 2026-09-24
+categories:
+  - Microbiome
+  - Bioinformatics
+  - Long-read sequencing
+  - Metabarcoding
+  - ASV
+  - Strain tracking
+image: ../assets/logo_late_lactation.jpeg
+---
+
+## Overview
+
+The gut microbiota plays an important role in piglet health and development. Maternal transmission of bacteria represents a major mechanism contributing to the establishment of the early-life gut microbiota.
+
+This study investigates the transmission and persistence of bacterial strains from sows to their piglets throughout lactation and after weaning.
+
+Using long-read metabarcoding targeting the bacterial 16S-ITS-23S region, we investigated bacterial diversity and strain sharing in 17 sow-piglet families.
+
+A total of 204 faecal samples were analysed. The results highlight late lactation as a critical window for maternal bacterial transmission, with a substantial proportion of maternally transmitted bacterial populations persisting after weaning.
+
+The study also proposes a bioinformatics approach to identify putative bacterial strains from metabarcoding data by grouping ASVs according to their abundance covariance.
+
+## Methods
+
+### Study design and sample collection
+
+A total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets.
+
+Sampling was performed at different stages to investigate bacterial microbiota dynamics and maternal transmission:
+
+- **G110:** Late gestation in sows.
+- **L6:** Early lactation in sows and piglets.
+- **L28:** Late lactation in sows and piglets.
+- **Post-weaning:** Five days after weaning in piglets.
+
+This longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.
+
+![Experimental design and sampling strategy](../assets/late_lactation/experimental_design_late_lactation.jpeg){#fig-design width="90%"}
+
+### Long-read metabarcoding sequencing
+
+The bacterial microbiota was characterised using a long-read metabarcoding approach targeting the complete 16S-ITS-23S region.
+
+Compared with conventional short-read 16S rRNA sequencing, this approach provides longer sequence information and potentially improves taxonomic resolution.
+
+The resulting sequencing data were used to characterise bacterial populations and investigate bacterial sharing between sows and their offspring.
+
+### Bioinformatics workflow
+
+The bioinformatics workflow consisted of several steps, from sequence processing to putative strain identification and transmission analysis.
+
+#### 1. ASV identification
+
+Amplicon Sequence Variants (ASVs) were identified from the sequencing data.
+
+ASVs represent unique sequence variants and were used as the basic units for downstream taxonomic and ecological analyses.
+
+A total of **6,064 ASVs** were obtained from the dataset.
+
+#### 2. Taxonomic assignment
+
+ASVs were affiliated with bacterial taxa to characterise the microbial composition of the samples.
+
+Taxonomic assignment was an important step for the subsequent identification of putative strains, since only ASVs assigned to the same bacterial species were considered for clustering.
+
+This species-level affiliation allowed the investigation of bacterial populations at a finer resolution than conventional community-level analyses.
+
+#### 3. Putative Strain (PS) identification
+
+To investigate bacterial transmission at a finer taxonomic resolution, a specific approach was developed to identify Putative Strains (PS).
+
+ASVs affiliated with the same bacterial species were grouped according to the covariance of their abundance profiles across samples.
+
+ASVs showing a strong abundance covariance (Pearson correlation coefficient r > 0.9) were clustered together and considered as belonging to the same putative strain.
+
+This approach resulted in the identification of **4,857 putative strains** from the initial 6,064 ASVs.
+
+The PS approach provides an approximation of strain-level resolution using metabarcoding data, without requiring whole-genome sequencing.
+
+
+#### 4. Strain persistence analysis
+
+The persistence of putative strains was investigated by comparing their presence across successive sampling time points.
+
+This analysis was performed separately in sows and piglets to identify:
+
+- Persistent bacterial strains within individual hosts.
+- Strains acquired or lost over time.
+- Bacterial populations maintained after weaning.
+
+In sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.
+
+In piglets, only 4.2 ± 2.5% of putative strains persisted from early lactation to five days after weaning.
+
+These analyses provided insights into the stability of bacterial populations in adult and young hosts.
+
+
+#### 5. Maternal transmission analysis
+
+Putative strains were compared between sows and their offspring to identify potential maternal transmission events.
+
+Strain sharing was assessed within sow-piglet families and compared with sharing between unrelated individuals.
+
+The timing of transmission was investigated by comparing early and late lactation.
+
+Particular attention was given to bacterial strains detected in piglets that persisted until the post-weaning period.
+
+#### 6. Statistical analysis
+
+Strain sharing and persistence were compared across individuals, families and sampling periods.
+
+Within-family strain sharing was compared with sharing between unrelated individuals to assess the specificity of maternal bacterial transmission.
+
+The analyses aimed to identify the importance of maternal relationships and sampling time in bacterial strain acquisition and persistence.
+
+## Results
+
+### Bioinformatics results
+
+#### ASV and Putative Strain identification
+
+A total of 6,064 ASVs were identified from the long-read metabarcoding dataset.
+
+The developed Putative Strain approach grouped ASVs affiliated with the same bacterial species according to their abundance covariance (r > 0.9).
+
+This clustering resulted in **4,857 putative strains**.
+
+This approach allowed bacterial populations to be investigated at a finer resolution than conventional species-level taxonomic profiling.
+
+#### Bacterial strain persistence
+
+The persistence analysis revealed different patterns between sows and piglets.
+
+In sows, approximately 27 ± 6% of putative strains persisted between late gestation and late lactation.
+
+In contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between early lactation and five days after weaning.
+
+These findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.
+
+![Strain persistence results](../assets/late_lactation/strain_persistence_late_lactation.jpeg){#fig-persistence-results width="90%"}
+
+#### Maternal strain sharing and transmission
+
+Putative strain sharing was significantly higher within sow-piglet families than between unrelated individuals (p < 0.05).
+
+Maternal transmission increased throughout lactation and peaked at L28, reaching **35 ± 7%**.
+
+Persistent maternally transmitted strains represented:
+
+- **2.7 ± 1.6%** for strains transmitted early in lactation and persisting after weaning.
+- **15.4 ± 5.6%** for strains transmitted by late lactation and persisting after weaning.
+
+These results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.
+
+![Maternal bacterial transmission](../assets/late_lactation/maternal_transmission_late_lactation.jpeg){#fig-transmission width="90%"}
+
+### Biological results
+
+Several bacterial taxa were associated with persistence and maternal transmission.
+
+Among the taxa reported in the study were:
+
+- *Limosilactobacillus reuteri*
+- *Lactobacillus amylovorus*
+- *Paraeggerthella hominis*
+- *Prevotella* spp.
+- *Sphaerochaeta globosa*
+- *Bariatricus comes*
+
+The bacterial taxa associated with persistent transmission differed depending on the timing of transmission.
+
+Overall, late lactation appeared to be a critical period for the transfer of maternal bacterial strains that persist in piglets after weaning.
+
+## Discussion
+
+This study highlights the importance of maternal bacterial transmission in shaping the early-life gut microbiota of piglets.
+
+The longitudinal analysis of putative strains provides information beyond conventional taxonomic profiling by allowing bacterial populations to be tracked across individuals and sampling periods.
+
+The proposed PS approach represents an interesting strategy for extracting additional information from long-read metabarcoding data.
+
+However, putative strains identified through abundance covariance should not be considered equivalent to genome-resolved bacterial strains. Further validation using isolate sequencing or metagenomic approaches would be needed to confirm strain identity.
+
+The results also suggest that late lactation represents an important period for maternal microbial transfer and the establishment of bacterial populations that persist after weaning.
+
+## Links
+
+- [bioRxiv article](https://www.biorxiv.org/content/10.64898/2026.09.23.753686v1.full)
+- [DOI: 10.64898/2026.09.23.753686](https://doi.org/10.64898/2026.09.23.753686)
+- [Git](https://forge.inrae.fr/geraldine.pascal/sow-to-piglet-data-article)
+- [Supplementary figures are available online](https://forge.inrae.fr/geraldine.pascal/sow-to-piglet-data-article/-/blob/main/PCI_Supplementary_figure_20260722.pdf?ref_type=heads)
