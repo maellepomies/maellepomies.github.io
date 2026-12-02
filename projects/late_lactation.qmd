@@ -31,7 +31,7 @@ The study also proposes a bioinformatics approach to identify putative bacterial
 
 ### Study design and sample collection
 
-A total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets.
+A total of 204 faecal samples were collected from 17 sow-piglet families, each consisting of one sow and three piglets. 
 
 Sampling was performed at different stages to investigate bacterial microbiota dynamics and maternal transmission:
 
@@ -42,7 +42,7 @@ Sampling was performed at different stages to investigate bacterial microbiota d
 
 This longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.
 
-![Experimental design and sampling strategy](../assets/late_lactation/experimental_design_late_lactation.jpg){#fig-design width="90%"}
+![Experimental design and sampling strategy](../assets/experimental_design_late_lactation.jpg){#fig-design width="90%"}
 
 ### Long-read metabarcoding sequencing
 
