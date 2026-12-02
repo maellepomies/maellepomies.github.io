@@ -11,6 +11,9 @@ website:
     foreground: "#333333"
 
     left:
+      - href: index.qmd
+        text: Home
+
       - href: projects.qmd
         text: Projects
 
@@ -18,7 +21,7 @@ website:
         text: Publications
 
       - href: cv.qmd
-        text: CV
+        text: resume/cv
 
 
   page-footer:

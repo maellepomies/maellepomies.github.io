@@ -4,7 +4,7 @@ title: "About me"
 
 <div class="profile">
 
-  <h1>Prénom Nom</h1>
+  <h1>Maëlle Pomiès</h1>
 
   <p class="profile-role">
     Bioinformatician
@@ -13,14 +13,6 @@ title: "About me"
   <p class="profile-location">
     📍 France
   </p>
-
-  <div class="profile-links">
-    <a href="https://github.com/maellepomies">GitHub</a>
-    <a href="https://www.linkedin.com/in/USERNAME/">LinkedIn</a>
-    <a href="mailto:your.email@example.com">Email</a>
-  </div>
-</div>
-
 
 I am a **bioinformatician** interested in the analysis and interpretation of biological data using computational approaches.
 
@@ -37,13 +29,6 @@ I use computational methods to address biological questions, from data preproces
 - 💻 R and Python for biological data analysis
 - 🔬 Computational approaches to biological questions
 
-## News
-
-::: {.news-list}
-**2026** — Currently developing my bioinformatics portfolio and documenting computational projects.
-
-**2026** — Working on reproducible analyses of high-throughput biological data.
-:::
 
 See the [CV](cv.qmd) page for education and experience, [Projects](projects.qmd) for selected work, and [Publications](publications.qmd) for my papers.
 
@@ -51,4 +36,4 @@ See the [CV](cv.qmd) page for education and experience, [Projects](projects.qmd)
 
 I am always interested in discussing **bioinformatics, computational biology, reproducible research and data analysis**.
 
-[GitHub](https://github.com/maellepomies) · [LinkedIn](https://www.linkedin.com/in/USERNAME/) · [Email](mailto:your.email@example.com)
+[GitHub](https://github.com/maellepomies) · [LinkedIn](https://www.linkedin.com/in/maelle-pomies/) · [Email](maelle.pomies17@gmail.com)
