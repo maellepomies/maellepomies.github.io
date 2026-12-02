@@ -6,11 +6,12 @@ description: "Bioinformatics workflow for ASV identification, putative strain cl
 date: 2026-09-24
 categories:
   - Microbiome
-  - Bioinformatics
   - Long-read sequencing
   - Metabarcoding
-  - ASV
   - Strain tracking
+  - FROGS
+  - R
+  - Bacteria
 image: ../assets/logo_late_lactation.jpeg
 ---
 
