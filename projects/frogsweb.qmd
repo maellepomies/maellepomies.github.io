@@ -4,6 +4,7 @@ title: "FROGS — Website"
 subtitle: "A web platform for the FROGS bioinformatics suite"
 description: "Design and development of the official FROGS website, providing documentation and resources for amplicon sequencing and microbiome analysis."
 categories: [Web development, Node JS, Java, FROGS]
+image: ../assets/logo_frogsweb.png
 ---
 
 ## Overview
