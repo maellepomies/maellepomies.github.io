@@ -1,0 +1,210 @@
+
+---
+title: "FunctionsExplorer"
+subtitle: "A Shiny application for exploring microbial functional profiles"
+description: "An interactive bioinformatics tool for exploring, comparing and visualising functional annotation profiles."
+date: 2026-11-16
+categories: [R, Shiny, Bioinformatics, Microbiome, Functional annotation, KEGG, CAZy, KOG]
+image: ../assets/logo_FunctionsExplorer.png
+---
+
+## Overview
+
+FunctionsExplorer is an interactive Shiny application developed in R for exploring and analysing microbial functional profiles.
+
+Functional annotation provides information about the biological roles and metabolic potential of microbial communities. However, exploring and comparing functional profiles across samples, experimental conditions and annotation databases can be challenging.
+
+FunctionsExplorer aims to facilitate the exploration and visualisation of functional annotation data through an interactive interface.
+
+The application supports several types of functional annotations, including:
+
+- **EC / KEGG:** Enzyme Commission numbers and KEGG functional annotations.
+- **KOG:** Eukaryotic Orthologous Groups.
+- **CAZy:** Carbohydrate-Active enZYmes.
+- **Free tables:** Custom functional annotation tables.
+
+The application allows users to import multiple datasets, filter samples, explore functional differences between groups and investigate enriched metabolic pathways.
+
+FunctionsExplorer combines interactive data exploration with statistical analyses and functional visualisation to facilitate the biological interpretation of microbial functional profiles.
+
+## Methods
+
+### Software and implementation
+
+FunctionsExplorer is developed in R as a Shiny application.
+
+The application provides an interactive interface for importing, filtering, analysing and visualising functional annotation datasets.
+
+Main technologies:
+
+- **R:** Data processing and statistical analyses.
+- **Shiny:** Interactive web application framework.
+- **KEGGREST:** Access to KEGG pathway information (optional).
+- **pathview:** Pathway visualisation (optional).
+
+### Functional annotation data
+
+FunctionsExplorer supports several functional annotation formats.
+
+#### EC / KEGG annotations
+
+EC numbers describe enzyme activities and can be used to investigate the functional and metabolic potential of microbial communities.
+
+KEGG annotations provide information about metabolic pathways and biological processes.
+
+These annotations can be explored to identify functional profiles and compare metabolic potential across samples.
+
+#### KOG annotations
+
+KOG (Eukaryotic Orthologous Groups) annotations provide functional classifications based on groups of orthologous proteins.
+
+They allow the exploration of functional categories and the comparison of biological functions across datasets.
+
+#### CAZy annotations
+
+CAZy annotations describe carbohydrate-active enzymes involved in the synthesis, degradation and modification of carbohydrates.
+
+These annotations are particularly useful for investigating microbial carbohydrate metabolism and the potential degradation of complex polysaccharides.
+
+#### Custom functional tables
+
+FunctionsExplorer also supports free annotation tables, allowing users to explore functional datasets beyond the predefined annotation systems.
+
+### Data import and dataset management
+
+The application allows the import of multiple datasets for functional exploration and comparison.
+
+Different functional annotation systems can be investigated through the same interactive interface.
+
+Users can filter samples to focus on specific experimental groups or subsets of the dataset.
+
+This functionality facilitates the exploration of functional profiles according to experimental conditions.
+
+### Multivariate analysis
+
+FunctionsExplorer includes multivariate analysis tools to investigate similarities and differences between functional profiles.
+
+#### Principal Coordinates Analysis (PCoA)
+
+PCoA is used to visualise similarities and dissimilarities between samples based on their functional profiles.
+
+This ordination approach allows the exploration of sample distribution and potential functional differences between experimental groups.
+
+#### PERMANOVA
+
+PERMANOVA is available to statistically assess differences in functional profiles between groups.
+
+It complements the PCoA visualisation by providing a statistical framework for evaluating group-level differences.
+
+### Differential functional analysis
+
+FunctionsExplorer includes volcano plots to explore differences in functional features between groups.
+
+Volcano plots provide a visual representation of the relationship between statistical significance and the magnitude of differences.
+
+They help identify potentially important functional features associated with specific experimental conditions.
+
+### Pathway enrichment analysis
+
+The application includes a pathway enrichment module to investigate the biological significance of functional annotations.
+
+This functionality allows users to explore enriched metabolic pathways and identify biological processes potentially associated with their datasets.
+
+An optional KEGG pathway visualisation is available through the `pathview` and `KEGGREST` R packages.
+
+### Keyword group exploration
+
+FunctionsExplorer also provides tools to explore groups of keywords within functional annotation datasets.
+
+This functionality facilitates the organisation and exploration of functional annotations based on biological terms or categories of interest.
+
+It provides an additional way to investigate functional profiles, particularly when working with custom annotation tables.
+
+## Results
+
+### Functional profile exploration
+
+FunctionsExplorer provides an interactive environment for exploring microbial functional profiles from different annotation systems.
+
+The possibility of importing multiple datasets and filtering samples facilitates comparisons between experimental conditions.
+
+### Multivariate analysis and group comparisons
+
+The PCoA and PERMANOVA functionalities allow users to investigate the structure of functional profiles and assess differences between groups.
+
+These analyses provide complementary information about functional similarities and differences across samples.
+
+### Identification of differential functions
+
+Volcano plots facilitate the identification and visualisation of functional features that differ between groups.
+
+They provide an overview of potentially relevant functional changes associated with experimental conditions.
+
+### Metabolic pathway exploration
+
+The pathway enrichment module allows users to investigate the biological relevance of functional annotations.
+
+The optional KEGG pathway visualisation provides an additional way to explore the organisation of functional information within metabolic pathways.
+
+### Functional annotation exploration
+
+The support of EC / KEGG, KOG, CAZy and custom annotation tables makes FunctionsExplorer suitable for exploring different types of functional information within a single application.
+
+## Installation
+
+FunctionsExplorer can be installed from GitHub using the `remotes` package.
+
+```r
+install.packages("remotes")
+
+remotes::install_github("maelle.pomies/functionsexplorer.git")
+```
+
+### Optional dependencies
+
+To enable KEGG pathway visualisation in the "Pathway enrichment" tab, install the following Bioconductor packages:
+
+```r
+install.packages("BiocManager")
+
+BiocManager::install(c("pathview", "KEGGREST"))
+```
+
+## Usage
+
+Once installed, FunctionsExplorer can be launched directly from R.
+
+```r
+library(FunctionsExplorer)
+
+run_app()
+```
+
+### Reference files
+
+The application uses reference files for functional annotation.
+
+The following files should be placed in `inst/app/` before installing the package:
+
+| File | Expected column | Annotation type |
+|:---|:---|:---|
+| `ec.csv` | `EC` | EC / KEGG |
+| `cazymes.csv` | `cazy_family` | CAZy |
+| `kog.csv` | `KOG` | KOG |
+
+If a reference file is missing, the corresponding annotation type is disabled.
+
+### Development
+
+For development purposes, the application can be launched directly from the source code using `devtools`.
+
+```r
+devtools::load_all()
+
+run_app()
+```
+
+## Links
+
+- [Code repository – FunctionsExplorer](https://forge.inrae.fr/maelle.pomies/functionsexplorer)
+
