@@ -5,7 +5,6 @@ title-block-banner: false
 
 format:
   html:
-    css: projects.css
     include-in-header:
       - text: |
           <script src="assets/projects-modal.js"></script>
