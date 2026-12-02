@@ -12,7 +12,7 @@ categories:
   - FROGS
   - R
   - Bacteria
-image: ../assets/logo_late_lactation.jpeg
+image: ../assets/logo_late_lactation.jpg
 ---
 
 ## Overview
@@ -42,7 +42,7 @@ Sampling was performed at different stages to investigate bacterial microbiota d
 
 This longitudinal sampling design allowed the investigation of bacterial acquisition, persistence and transmission throughout early life.
 
-![Experimental design and sampling strategy](../assets/late_lactation/experimental_design_late_lactation.jpeg){#fig-design width="90%"}
+![Experimental design and sampling strategy](../assets/late_lactation/experimental_design_late_lactation.jpg){#fig-design width="90%"}
 
 ### Long-read metabarcoding sequencing
 
@@ -144,7 +144,7 @@ In contrast, only 4.2 ± 2.5% of putative strains persisted in piglets between e
 
 These findings suggest that the establishment and maintenance of bacterial populations differ substantially between adult and young hosts.
 
-![Strain persistence results](../assets/late_lactation/strain_persistence_late_lactation.jpeg){#fig-persistence-results width="90%"}
+![Strain persistence results](../assets/late_lactation/strain_persistence_late_lactation.jpg){#fig-persistence-results width="90%"}
 
 #### Maternal strain sharing and transmission
 
@@ -159,7 +159,7 @@ Persistent maternally transmitted strains represented:
 
 These results highlight the importance of late lactation in the transmission of bacterial strains from sows to piglets.
 
-![Maternal bacterial transmission](../assets/late_lactation/maternal_transmission_late_lactation.jpeg){#fig-transmission width="90%"}
+![Maternal bacterial transmission](../assets/late_lactation/maternal_transmission_late_lactation.jpg){#fig-transmission width="90%"}
 
 ### Biological results
 
