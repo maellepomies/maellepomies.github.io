@@ -1,0 +1,65 @@
+
+/* =========================================
+   PROJECTS PAGE - FULL WIDTH RESPONSIVE GRID
+   ========================================= */
+
+/* Remove the global width restrictions */
+body:has(#listing-listing) #quarto-content {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+body:has(#listing-listing) main.content {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+/* Listing container */
+#listing-listing,
+#listing-listing .quarto-listing-container-grid {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* Actual Quarto grid */
+#listing-listing .list.grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 1.5rem !important;
+  width: 100% !important;
+}
+
+/* Grid items */
+#listing-listing .list.grid > [class*="g-col"] {
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* Cards */
+#listing-listing .quarto-grid-item {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+}
+
+/* Images */
+#listing-listing .quarto-grid-item img,
+#listing-listing .listing-item-img-placeholder {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover;
+}
+
+/* Card content */
+#listing-listing .card-body {
+  padding: 1.5rem !important;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+  #listing-listing .list.grid {
+    grid-template-columns: 1fr !important;
+  }
+}

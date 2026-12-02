@@ -2,6 +2,7 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/frogsweb.html",
       "/projects/rnaseq.html",
       "/projects/functionsexplorer.html",
       "/projects/late_lactation.html",
