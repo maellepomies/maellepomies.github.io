@@ -4,7 +4,7 @@ title: "FunctionsExplorer"
 subtitle: "A Shiny application for exploring microbial functional profiles"
 description: "An interactive bioinformatics tool for exploring, comparing and visualising functional annotation profiles."
 date: 2026-11-16
-categories: [R, Shiny, Bioinformatics, Microbiome, Functional annotation, KEGG, CAZy, KOG]
+categories: [R, Shiny, Bioinformatics, Microbiome, Functional annotation, KEGG, CAZy, KOG, FiFi, Picrust2]
 image: ../assets/logo_FunctionsExplorer.png
 ---
 
