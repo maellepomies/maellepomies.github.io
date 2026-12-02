@@ -1,0 +1,37 @@
+
+---
+title: "FROGS — Website"
+subtitle: "A web platform for the FROGS bioinformatics suite"
+description: "Design and development of the official FROGS website, providing documentation and resources for amplicon sequencing and microbiome analysis."
+categories: [Web development, Node JS, Java, FROGS]
+---
+
+## Overview
+
+FROGS is a bioinformatics suite dedicated to the analysis of amplicon sequencing data. It supports the processing of raw reads through to taxonomic and functional insights, with built-in statistical analysis.
+
+I designed and developed the official FROGS website to provide researchers, students and other users with a centralised platform to discover the software, access its documentation and learn how to use its tools.
+
+The website presents the different components of FROGS and provides resources for using the software through both Galaxy and command-line interfaces.
+
+## Website features
+
+- **Documentation and tutorials:** step-by-step guides covering the different FROGS modules and their use on Galaxy or via command line.
+- **FROGS Core:** documentation for read processing, chimera removal, clustering and ASV filtering, taxonomic affiliation and phylogenetic tree construction.
+- **FROGS Stat:** tutorials for microbial community analysis, including taxonomic composition, alpha and beta diversity, ordination, clustering, multivariate analysis and differential abundance.
+- **FROGS Func:** documentation for functional inference using PICRUSt2, from gene family abundance prediction to metabolic pathway inference.
+- **FAQ and training:** resources to help users get started and learn how to use the platform.
+- **Companion tools:** presentation of complementary applications such as Easy16S, affiliationExplorer and LEAP.
+- **Publications and news:** access to scientific references, project updates and useful resources.
+
+## My contribution
+
+I worked on the design and development of the FROGS website, with the aim of making the documentation and resources of the software suite accessible and easy to navigate.
+
+The website brings together technical documentation, practical tutorials, scientific publications and links to installation resources in a single interface.
+
+## Links
+
+- [FROGS official website](https://frogs.inrae.fr/)
+
+
